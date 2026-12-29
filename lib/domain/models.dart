@@ -30,7 +30,7 @@ class WordEntry {
   final String memoryTip;
   final List<String> synonyms;
   final List<String> antonyms;
-  final String? pushDate; // 仅 108-110 有真实推送日期，其余为空
+  final String? pushDate; // 每词一天：seq 1 = 2026-09-11，依次顺延（与单词推送空间一致）
 
   const WordEntry({
     required this.id,
