@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:provider/provider.dart';
 
+import '../../version.dart';
 import '../app_state.dart';
 import '../l10n.dart';
 import '../theme.dart';
@@ -175,6 +176,10 @@ class _SettingsPageState extends State<SettingsPage> {
                       children: [
                         TextField(
                           controller: _urlCtrl,
+                          // 关闭拼写检查：部分 Android 机型上系统拼写检查服务
+                          // 会在输入框构建时抛空值错误（界面渲染失败）。
+                          spellCheckConfiguration:
+                              const SpellCheckConfiguration.disabled(),
                           decoration: InputDecoration(
                             labelText: settings.tr('settings.syncUrlLabel'),
                             hintText: settings.tr('settings.syncUrlHint'),
@@ -321,7 +326,7 @@ class _SettingsPageState extends State<SettingsPage> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        const Text('NewsWorld 1.0.0',
+                        const Text('NewsWorld $kAppVersion',
                             style: TextStyle(fontWeight: FontWeight.w700)),
                         const SizedBox(height: 6),
                         Text(settings.tr('settings.aboutBody')),
