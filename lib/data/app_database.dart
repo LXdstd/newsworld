@@ -75,11 +75,21 @@ class AppDatabase {
     // 接口 128KB 命令行参数上限，无法上传；内容与顺序与原文件完全一致。
     final words = <WordEntry>[];
     for (final part in ['words-1', 'words-2', 'words-3']) {
-      final raw = await rootBundle.loadString('assets/data/$part.json');
+      late final String raw;
+      try {
+        raw = await rootBundle.loadString('assets/data/$part.json');
+      } catch (e) {
+        throw StateError('种子数据 $part.json 加载失败：$e');
+      }
       words.addAll((jsonDecode(raw) as List)
           .map((e) => WordEntry.fromJson(e as Map<String, dynamic>)));
     }
-    final briefRaw = await rootBundle.loadString('assets/data/briefings.json');
+    late final String briefRaw;
+    try {
+      briefRaw = await rootBundle.loadString('assets/data/briefings.json');
+    } catch (e) {
+      throw StateError('种子数据 briefings.json 加载失败：$e');
+    }
     final briefings = (jsonDecode(briefRaw) as List)
         .map((e) => Briefing.fromJson(e as Map<String, dynamic>))
         .toList();
