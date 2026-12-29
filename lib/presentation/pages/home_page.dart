@@ -73,6 +73,8 @@ class HomePage extends StatelessWidget {
               ))
             else
               _TodayWordCard(word: today, state: state),
+            SectionTitle(settings.tr('home.recentWords')),
+            _RecentWordsCard(state: state),
             SectionTitle(settings.tr('home.todayBriefing'),
                 trailing: const _BriefingLink()),
             if (briefing == null)
@@ -268,6 +270,54 @@ class _TodayWordCard extends StatelessWidget {
   }
 }
 
+/// 最近单词：今日单词往前 7 天（含今天），一行一个，点开看详情。
+/// 首页不只剩一张今日卡，往回翻的词也能直接看到。
+class _RecentWordsCard extends StatelessWidget {
+  final AppState state;
+  const _RecentWordsCard({required this.state});
+
+  @override
+  Widget build(BuildContext context) {
+    final settings = context.watch<AppSettings>();
+    final lang = settings.effectiveLanguage;
+    final todaySeq = todayWordSeq(DateTime.now());
+    final recent = state.words
+        .where((w) => w.seq <= todaySeq && w.seq > todaySeq - 7)
+        .toList()
+      ..sort((a, b) => b.seq.compareTo(a.seq));
+    if (recent.isEmpty) return const SizedBox.shrink();
+    return Card(
+      child: Column(
+        children: [
+          for (var i = 0; i < recent.length; i++) ...[
+            ListTile(
+              contentPadding:
+                  const EdgeInsets.symmetric(horizontal: 18, vertical: 2),
+              title: Text(recent[i].word,
+                  style: const TextStyle(fontWeight: FontWeight.w600)),
+              subtitle: Text(
+                  '${recent[i].partOfSpeech}  ${recent[i].meaningZh}',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis),
+              trailing: Text(
+                  statusLabel(lang, state.statusOf(recent[i].id)),
+                  style: TextStyle(
+                      fontSize: 12,
+                      color: statusColor(context, state.statusOf(recent[i].id)))),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute(
+                    builder: (_) => WordDetailPage(word: recent[i])),
+              ),
+            ),
+            if (i < recent.length - 1)
+              const Divider(height: 1, indent: 18, endIndent: 18),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
 class _TodayBriefingCard extends StatelessWidget {
   final Briefing briefing;
   const _TodayBriefingCard({required this.briefing});
@@ -289,8 +339,11 @@ class _TodayBriefingCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                  formatDateWithWeekday(
-                      lang, DateTime.parse(briefing.date)),
+                  // 日期解析失败时直接显示原字符串，整张卡不因此崩掉。
+                  switch (DateTime.tryParse(briefing.date)) {
+                    null => briefing.date,
+                    final d => formatDateWithWeekday(lang, d),
+                  },
                   style: const TextStyle(
                       color: AppColors.accent, fontWeight: FontWeight.w600)),
               const SizedBox(height: 6),
