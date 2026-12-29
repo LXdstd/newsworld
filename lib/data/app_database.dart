@@ -71,10 +71,14 @@ class AppDatabase {
   }
 
   Future<void> _seed(Database db) async {
-    final wordsRaw = await rootBundle.loadString('assets/data/words.json');
-    final words = (jsonDecode(wordsRaw) as List)
-        .map((e) => WordEntry.fromJson(e as Map<String, dynamic>))
-        .toList();
+    // 词库拆成 3 个 part 文件：单个 words.json 301KB，超 GitHub 单文件
+    // 接口 128KB 命令行参数上限，无法上传；内容与顺序与原文件完全一致。
+    final words = <WordEntry>[];
+    for (final part in ['words-1', 'words-2', 'words-3']) {
+      final raw = await rootBundle.loadString('assets/data/$part.json');
+      words.addAll((jsonDecode(raw) as List)
+          .map((e) => WordEntry.fromJson(e as Map<String, dynamic>)));
+    }
     final briefRaw = await rootBundle.loadString('assets/data/briefings.json');
     final briefings = (jsonDecode(briefRaw) as List)
         .map((e) => Briefing.fromJson(e as Map<String, dynamic>))
