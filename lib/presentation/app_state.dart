@@ -43,7 +43,16 @@ class AppState extends ChangeNotifier {
     }
     await tts.init();
     await _checkOnline();
-    lastSyncAt = await sync.lastSyncAt;
+    try {
+      lastSyncAt = await sync.lastSyncAt;
+    } catch (_) {}
+    ready = true;
+    notifyListeners();
+  }
+
+  /// 后台启动超时等情况下由 main() 调用：显示错误页而不是一直转圈。
+  void markStartupFailed(String message) {
+    startupError = message;
     ready = true;
     notifyListeners();
   }
