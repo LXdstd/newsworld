@@ -37,5 +37,7 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/data/words.json
+    - assets/data/words-1.json
+    - assets/data/words-2.json
+    - assets/data/words-3.json
     - assets/data/briefings.json
