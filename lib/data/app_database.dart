@@ -277,7 +277,7 @@ class AppDatabase {
           date: d,
           theme: themes[d] ?? '',
           trendSummary: trends[d] ?? const [],
-          items: byDate[d]!,
+          items: byDate[d] ?? const [],
         )
     ];
   }
