@@ -63,7 +63,7 @@ App 通过两种方式同步新内容（见设置页“同步”）：
 - `version`：整数，目前为 1。App 忽略未知的新字段，向后兼容。
 - `words` / `briefings`：均可为空数组；缺失时按空数组处理。
 - 词条 `id` 即单词本身（小写）；`seq` 为推送顺序号，与
-  `assets/data/words.json` 的顺序衔接（2026-12-29 为第 110 词，
+  `assets/data/words-1.json`、`words-2.json`、`words-3.json` 的顺序衔接（2026-12-29 为第 110 词，
   2026-12-30 为第 111 词 humidity，以此类推）。
 - 早报 `id` 即日期 `YYYY-MM-DD`；资讯 `id` 为 `<date>-<序号>`。
 - `category` 只能是 `storage`（储能）/ `solar`（光伏）/ `wind`（风电）。
