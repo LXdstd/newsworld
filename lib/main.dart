@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -9,30 +11,26 @@ import 'presentation/pages/home_page.dart';
 import 'presentation/pages/words_page.dart';
 import 'presentation/theme.dart';
 
-void main() async {
+void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  // Release 下构建错误也不再静默：显示成文字，方便定位。
+  ErrorWidget.builder = (details) => Material(
+        color: const Color(0xFFF7F6F2),
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Center(
+            child: Text(
+              '界面渲染失败：\n${details.exception}',
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ),
+      );
   final db = AppDatabase();
   final appState = AppState(db);
   final settings = AppSettings();
-  // 恢复保存的主题、字号与语言（读本地数据库；失败则用默认值，绝不阻塞启动）。
-  try {
-    final theme = await db.getSetting('theme');
-    if (theme == 'light') settings.themeMode = AppThemeMode.light;
-    if (theme == 'dark') settings.themeMode = AppThemeMode.dark;
-    final scale = double.tryParse(await db.getSetting('font_scale') ?? '');
-    if (scale != null) settings.fontScale = scale.clamp(0.9, 1.3);
-    final lang = await db.getSetting('language');
-    if (lang == 'zh') settings.language = AppLanguage.zh;
-    if (lang == 'en') settings.language = AppLanguage.en;
-  } catch (_) {}
-  await appState.init();
-  // 自动同步：仅在配置了同步 URL 且开关打开时才尝试；失败静默保留本地数据。
-  if (await appState.sync.autoSync) {
-    final url = await appState.sync.syncUrl;
-    if (url != null && url.isNotEmpty) {
-      await appState.runSyncFromUrl();
-    }
-  }
+  // 先出界面（加载态），再后台初始化：任何一步卡住或失败，
+  // 界面上都有转圈或错误页，不会再停在原生启动背景上。
   runApp(
     MultiProvider(
       providers: [
@@ -42,6 +40,43 @@ void main() async {
       child: const NewsWorldApp(),
     ),
   );
+  // ignore: unawaited_futures
+  _startAsync(appState, settings);
+}
+
+/// 首帧之后的后台启动：建库、恢复设置、同步。任何异常都落在
+/// AppState.startupError（错误页显示），绝不抛到 main() 外。
+Future<void> _startAsync(AppState appState, AppSettings settings) async {
+  try {
+    await appState.init().timeout(const Duration(seconds: 20),
+        onTimeout: () {
+      appState.markStartupFailed('启动超时（20 秒），请点重试，或卸载重装。');
+    });
+  } catch (_) {
+    // init 内部已处理数据库失败；这里只防漏网异常。
+  }
+  if (appState.startupError != null) return;
+  // 恢复保存的主题、字号与语言（读本地数据库；失败则用默认值）。
+  try {
+    final theme = await appState.db.getSetting('theme');
+    if (theme == 'light') settings.themeMode = AppThemeMode.light;
+    if (theme == 'dark') settings.themeMode = AppThemeMode.dark;
+    final scale =
+        double.tryParse(await appState.db.getSetting('font_scale') ?? '');
+    if (scale != null) settings.fontScale = scale.clamp(0.9, 1.3);
+    final lang = await appState.db.getSetting('language');
+    if (lang == 'zh') settings.language = AppLanguage.zh;
+    if (lang == 'en') settings.language = AppLanguage.en;
+  } catch (_) {}
+  // 自动同步：仅在配置了同步 URL 且开关打开时才尝试；失败静默保留本地数据。
+  try {
+    if (await appState.sync.autoSync) {
+      final url = await appState.sync.syncUrl;
+      if (url != null && url.isNotEmpty) {
+        await appState.runSyncFromUrl();
+      }
+    }
+  } catch (_) {}
 }
 
 class NewsWorldApp extends StatelessWidget {
