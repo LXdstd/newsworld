@@ -18,6 +18,9 @@ class AppState extends ChangeNotifier {
   final TtsService tts;
 
   bool ready = false;
+  /// 启动失败时这里有原因（例如种子数据读不到、数据库打不开）。
+  /// 为空表示启动正常。界面据此显示错误页而不是一直空白。
+  String? startupError;
   List<WordEntry> words = [];
   List<Briefing> briefings = [];
   Map<String, Map<String, dynamic>> records = {};
@@ -27,13 +30,30 @@ class AppState extends ChangeNotifier {
   String? lastSyncAt;
 
   Future<void> init() async {
-    await db.db; // 触发建库 + 种子导入
-    await refreshAll();
+    // 数据库初始化失败时不要让 main() 卡死在 runApp 之前（那会一直灰屏），
+    // 而是记下原因、照常进界面显示错误页。
+    try {
+      await db.db; // 触发建库 + 种子导入
+      await refreshAll();
+    } catch (e) {
+      startupError = '数据库初始化失败：$e';
+      ready = true;
+      notifyListeners();
+      return;
+    }
     await tts.init();
     await _checkOnline();
     lastSyncAt = await sync.lastSyncAt;
     ready = true;
     notifyListeners();
+  }
+
+  /// 错误页上的“重试”：重新走一遍初始化。
+  Future<void> retryInit() async {
+    startupError = null;
+    ready = false;
+    notifyListeners();
+    await init();
   }
 
   Future<void> _checkOnline() async {
