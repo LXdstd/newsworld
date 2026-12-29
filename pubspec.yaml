@@ -1,7 +1,7 @@
 name: newsworld
 description: "NewsWorld — 离线优先的 CET-6 单词学习与新能源行业早报 App（为 RiceRain 个人使用）。"
 publish_to: "none"
-version: 1.0.0+1
+version: 1.0.4+4
 
 environment:
   sdk: ^3.5.0
