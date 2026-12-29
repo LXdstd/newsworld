@@ -26,18 +26,11 @@ Future<AppState> loadRealState() async {
         list.map((e) => WordEntry.fromJson(e as Map<String, dynamic>)));
   }
   final rawB = await rootBundle.loadString('assets/data/briefings.json');
-  final briefings = (jsonDecode(rawB) as List).map((b) {
-    final m = b as Map<String, dynamic>;
-    return Briefing(
-      id: m['date'] as String,
-      date: m['date'] as String,
-      theme: m['theme'] as String,
-      trendSummary: (m['trend'] as List).cast<String>(),
-      items: (m['items'] as List)
-          .map((e) => NewsItem.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
-  }).toList()
+  // 注意：briefings.json 里趋势字段叫 trend_summary（不是 trend），
+  // 直接用 Briefing.fromJson，别手写字段映射，免得键名漂移。
+  final briefings = (jsonDecode(rawB) as List)
+      .map((b) => Briefing.fromJson(b as Map<String, dynamic>))
+      .toList()
     ..sort((a, b) => b.date.compareTo(a.date));
   state.words = words;
   state.briefings = briefings;
