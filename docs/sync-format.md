@@ -3,7 +3,9 @@
 App 通过两种方式同步新内容（见设置页“同步”）：
 
 1. **同步 URL**：App 向配置的 URL 发 GET 请求，取回一个 `updates.json`。
-   默认同步地址留空——未配置时 App 不发起任何同步请求。
+   默认同步地址是本仓库的 GitHub raw 地址
+   （`https://raw.githubusercontent.com/LXdstd/newsworld/main/updates/updates.json`），
+   由 RR 每天更新（07:09 单词、07:30 早报）；在设置页留空则只用文件导入，App 不发起任何同步请求。
 2. **文件导入**：在聊天里收到 `updates.json` 后，用手机文件管理器/分享菜单
    把文件交给 NewsWorld（设置页 → 同步 → 文件导入），选择该文件即可。
 
