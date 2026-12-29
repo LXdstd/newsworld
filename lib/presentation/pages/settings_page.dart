@@ -38,13 +38,19 @@ class _SettingsPageState extends State<SettingsPage> {
   }
 
   Future<void> _load() async {
-    final state = context.read<AppState>();
-    _syncUrl = await state.sync.syncUrl;
-    _lastSync = await state.sync.lastSyncAt;
-    _autoSync = await state.sync.autoSync;
-    _wordCount = await state.db.countWords();
-    _newsCount = await state.db.countNews();
-    _urlCtrl.text = _syncUrl ?? '';
+    // 本地数据读失败（例如数据库一时打不开）也不让设置页崩掉：
+    // 读到多少用多少，读不到的用默认值，页面照常显示。
+    try {
+      final state = context.read<AppState>();
+      _syncUrl = await state.sync.syncUrl;
+      _lastSync = await state.sync.lastSyncAt;
+      _autoSync = await state.sync.autoSync;
+      _wordCount = await state.db.countWords();
+      _newsCount = await state.db.countNews();
+      _urlCtrl.text = _syncUrl ?? '';
+    } catch (_) {
+      // 保持默认值（_syncUrl 为 null、计数为 0），页面继续渲染。
+    }
     if (mounted) setState(() => _loading = false);
   }
 
