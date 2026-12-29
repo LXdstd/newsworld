@@ -94,6 +94,33 @@ class _MainShellState extends State<MainShell> {
         body: Center(child: CircularProgressIndicator()),
       );
     }
+    if (state.startupError != null) {
+      return Scaffold(
+        appBar: AppBar(title: Text(settings.tr('app.name'))),
+        body: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Icon(Icons.error_outline, size: 48),
+              const SizedBox(height: 16),
+              Text(settings.tr('startup.failed'),
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.titleLarge),
+              const SizedBox(height: 12),
+              Text(state.startupError!,
+                  style: Theme.of(context).textTheme.bodyMedium),
+              const SizedBox(height: 24),
+              FilledButton(
+                onPressed: () => state.retryInit(),
+                child: Text(settings.tr('startup.retry')),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
     return Scaffold(
       body: IndexedStack(index: _index, children: _pages),
       bottomNavigationBar: BottomNavigationBar(
