@@ -17,10 +17,20 @@ class SyncService {
   final AppDatabase _db;
 
   static const keySyncUrl = 'sync_url';
+
+  /// 默认同步地址：本仓库的 GitHub raw 地址，由 RR 每天更新
+  /// （单词 07:09、早报 07:30）。未设置过时用它；显式留空则只用文件导入。
+  static const defaultSyncUrl =
+      'https://raw.githubusercontent.com/LXdstd/newsworld/main/updates/updates.json';
   static const keyLastSync = 'last_sync_at';
   static const keyAutoSync = 'auto_sync'; // '1' / '0'
 
-  Future<String?> get syncUrl async => _db.getSetting(keySyncUrl);
+  Future<String?> get syncUrl async {
+    final v = await _db.getSetting(keySyncUrl);
+    if (v == null) return defaultSyncUrl;
+    if (v.trim().isEmpty) return null;
+    return v.trim();
+  }
   Future<void> setSyncUrl(String url) =>
       _db.setSetting(keySyncUrl, url.trim());
   Future<String?> get lastSyncAt async => _db.getSetting(keyLastSync);
