@@ -49,7 +49,9 @@
 
 ## 种子数据（真实内容，无编造）
 
-- 词库：`assets/data/words.json`，287 词，顺序与
+- 词库：`assets/data/words-1.json`、`words-2.json`、`words-3.json`
+  （seq 1–100 / 101–200 / 201–287；单个 words.json 301KB 超 GitHub
+  单文件接口 128KB 上限，故拆成 3 个文件，内容与顺序不变），287 词，顺序与
   `~/workspace/goals/goal-3/hidden_files/cet6-vocab.md` 一致（已用
   `tools/validate_data.py` 校验：数量 287、无重复、顺序一致、每词字段完整）。
   其中 108 dilemma、109 pragmatic、110 reluctant 按聊天推送原文；
@@ -117,7 +119,9 @@ lib/
     pages/                   # home_page / words_page / briefing_page / settings_page
     widgets/common.dart      # 共用组件（单词详情正文、分类 chip 等）
 assets/data/
-  words.json                 # 287 词种子数据
+  words-1.json             # 287 词种子数据（seq 1–100）
+  words-2.json             # 287 词种子数据（seq 101–200）
+  words-3.json             # 287 词种子数据（seq 201–287）
   briefings.json             # 三期早报种子数据
 test/
   seed_data_test.dart        # 种子数据校验（Dart 侧）
