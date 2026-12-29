@@ -167,6 +167,9 @@ class AppStrings {
     'status.learning': '学习中',
     'status.review': '待复习',
     'status.mastered': '已掌握',
+    'app.name': 'NewsWorld',
+    'startup.failed': '启动失败',
+    'startup.retry': '重试',
   };
 
   static const Map<String, String> en = {
@@ -322,6 +325,9 @@ class AppStrings {
     'status.learning': 'Learning',
     'status.review': 'For review',
     'status.mastered': 'Mastered',
+    'app.name': 'NewsWorld',
+    'startup.failed': 'Startup failed',
+    'startup.retry': 'Retry',
   };
 
   /// 取文案：缺 key 时回退中文、再回退 key 本身（不应发生，测试会拦住）。
