@@ -13,13 +13,13 @@ import 'presentation/theme.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  // Release 下构建错误也不再静默：显示异常 + 堆栈前 15 行，方便定位到具体文件和行号。
+  // Release 下构建错误也不再静默：显示异常 + 出错的 widget + 完整堆栈前 20 行
+  // （不过滤 package，框架 / 插件层抛出的空值错误也能定位）。
   ErrorWidget.builder = (details) {
     final stackLines = details.stack
         ?.toString()
         .split('\n')
-        .where((l) => l.contains('package:newsworld/'))
-        .take(15)
+        .take(20)
         .join('\n');
     return Material(
       color: const Color(0xFFF7F6F2),
@@ -35,6 +35,12 @@ void main() {
                   style: TextStyle(fontSize: 20)),
               const SizedBox(height: 8),
               Text('${details.exception}', textAlign: TextAlign.center),
+              if (details.context != null) ...[
+                const SizedBox(height: 8),
+                Text('出错位置：${details.context}',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(fontSize: 12)),
+              ],
               if (stackLines != null && stackLines.isNotEmpty) ...[
                 const SizedBox(height: 16),
                 Text(stackLines,
