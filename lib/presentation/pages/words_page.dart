@@ -79,6 +79,9 @@ class _WordsPageState extends State<WordsPage> {
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
             child: TextField(
+              // 与设置页同步地址输入框同理：关闭拼写检查，避免部分机型上的空值崩溃。
+              spellCheckConfiguration:
+                  const SpellCheckConfiguration.disabled(),
               decoration: InputDecoration(
                 hintText: settings.tr('words.searchHint'),
                 prefixIcon: const Icon(Icons.search),
