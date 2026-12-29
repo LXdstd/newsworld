@@ -20,6 +20,7 @@ class AppStrings {
     'nav.briefing': '早报',
     'settings.tooltip': '设置',
     'home.todayWord': '今日单词',
+    'home.recentWords': '最近单词',
     'home.todayBriefing': '今日早报',
     'home.allBriefings': '全部早报',
     'home.progress': '学习进度',
@@ -134,7 +135,7 @@ class AppStrings {
     'settings.syncUrlLabel': '同步地址（updates.json 的 URL）',
     'settings.syncUrlHint': '留空则只用文件导入',
     'settings.syncNote':
-        '默认留空。等你提供稳定的公开地址（建议用本仓库的 GitHub raw 地址）后，由 RR 填入；之后每日 07:09 单词、07:30 早报的更新文件由 RR 生成并更新到该地址。在填入之前，App 不会向任何地址发起同步请求。',
+        '默认使用本仓库的 GitHub raw 地址，由 RR 每天更新（07:09 单词、07:30 早报）。也可改成你自己的公开地址；留空则只用文件导入，不联网同步。',
     'settings.saveUrl': '保存地址',
     'settings.syncNow': '立即同步',
     'settings.importFile': '文件导入',
@@ -178,6 +179,7 @@ class AppStrings {
     'nav.briefing': 'Briefing',
     'settings.tooltip': 'Settings',
     'home.todayWord': "Today's Word",
+    'home.recentWords': 'Recent Words',
     'home.todayBriefing': "Today's Briefing",
     'home.allBriefings': 'All Briefings',
     'home.progress': 'Learning Progress',
@@ -292,7 +294,7 @@ class AppStrings {
     'settings.syncUrlLabel': 'Sync URL (address of updates.json)',
     'settings.syncUrlHint': 'Leave empty to use file import only',
     'settings.syncNote':
-        'Empty by default. Once you provide a stable public address (a GitHub raw URL of this repo works), RR will fill it in; RR then updates the file daily — words at 07:09, briefing at 07:30. Until then, the app makes no sync requests.',
+        'Defaults to this repo’s GitHub raw URL, updated daily by RR (words at 07:09, briefing at 07:30). You can change it to your own public address; leave it empty to use file import only, with no online sync.',
     'settings.saveUrl': 'Save URL',
     'settings.syncNow': 'Sync now',
     'settings.importFile': 'Import file',
