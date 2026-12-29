@@ -7,12 +7,15 @@ import 'package:newsworld/domain/models.dart';
 /// 种子数据校验：与 tools/validate_data.py 同一套断言，在 Dart 侧再跑一遍。
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  test('words.json: 287 words, in order, no duplicates, complete fields',
+  test('words-1/2/3.json: 287 words, in order, no duplicates, complete fields',
       () async {
-    final raw = await rootBundle.loadString('assets/data/words.json');
-    final list = (jsonDecode(raw) as List)
-        .map((e) => WordEntry.fromJson(e as Map<String, dynamic>))
-        .toList();
+    // 词库拆成 3 个 part 文件（见 assets/data/），按顺序拼接。
+    final list = <WordEntry>[];
+    for (final part in ['words-1', 'words-2', 'words-3']) {
+      final raw = await rootBundle.loadString('assets/data/$part.json');
+      list.addAll((jsonDecode(raw) as List)
+          .map((e) => WordEntry.fromJson(e as Map<String, dynamic>)));
+    }
     expect(list.length, 287);
     expect(list.map((w) => w.word).toSet().length, 287);
     for (var i = 0; i < list.length; i++) {
