@@ -265,9 +265,10 @@ class AppDatabase {
     for (final r in rows) {
       final date = r['briefing_date'] as String;
       byDate.putIfAbsent(date, () => []).add(_newsFromRow(r));
-      themes[date] = r['theme'] as String;
+      themes[date] = r['theme'] as String? ?? '';
       trends[date] =
-          (jsonDecode(r['trend_json'] as String) as List).cast<String>();
+          (jsonDecode(r['trend_json'] as String? ?? '[]') as List)
+              .cast<String>();
     }
     final dates = byDate.keys.toList()..sort((a, b) => b.compareTo(a));
     return [
@@ -282,17 +283,19 @@ class AppDatabase {
     ];
   }
 
+  // 行解析全部容错：某字段为空也不应让整期早报读不出来（真机上曾因此整卡崩溃）。
   static NewsItem _newsFromRow(Map<String, dynamic> r) => NewsItem(
         id: r['id'] as String,
-        category: r['category'] as String,
-        categoryZh: r['category_zh'] as String,
-        title: r['title'] as String,
-        body: r['body'] as String,
-        source: r['source'] as String,
-        publishedAt: r['published_at'] as String,
-        url: r['url'] as String,
-        extraUrls: (jsonDecode(r['extra_urls_json'] as String) as List)
-            .cast<String>(),
+        category: r['category'] as String? ?? '',
+        categoryZh: r['category_zh'] as String? ?? '',
+        title: r['title'] as String? ?? '',
+        body: r['body'] as String? ?? '',
+        source: r['source'] as String? ?? '',
+        publishedAt: r['published_at'] as String? ?? '',
+        url: r['url'] as String? ?? '',
+        extraUrls:
+            (jsonDecode(r['extra_urls_json'] as String? ?? '[]') as List)
+                .cast<String>(),
       );
 
   Future<Set<String>> favoriteNewsIds() async {
