@@ -1,0 +1,62 @@
+# NewsWorld APK 构建：Flutter stable + JDK 17，产物上传为 Artifact。
+# 触发：push 到 main、打 tag、手动 workflow_dispatch。
+# 注意：之前 LRRain 的 GitHub Actions 构建曾失败且未查日志，
+# 所以本 workflow 步骤拆得很细（每步独立可见日志），并先跑 doctor / analyze / test，
+# 任何一步失败都会直接标红，不会静默跳过。
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  release:
+    types: [published]
+
+jobs:
+  build-apk:
+    name: Build release APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Checkout
+        uses: actions/checkout@v4
+
+      - name: 2. Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: 3. Setup Flutter 3.35.4 (stable)
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.35.4"
+          channel: stable
+          cache: true
+
+      - name: 4. Flutter doctor
+        run: flutter doctor -v
+
+      - name: 5. Install dependencies
+        run: flutter pub get
+
+      - name: 6. Validate seed data (287 words + 3 briefings)
+        run: python3 tools/validate_data.py
+
+      - name: 7. Static analysis
+        run: flutter analyze
+
+      - name: 8. Unit tests
+        run: flutter test
+
+      - name: 9. Build release APK
+        run: flutter build apk --release
+
+      - name: 10. Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: newsworld-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+          retention-days: 30
