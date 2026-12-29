@@ -1,0 +1,2438 @@
+[
+ {
+  "id": "interim",
+  "seq": 201,
+  "word": "interim",
+  "part_of_speech": "adj./n.",
+  "phonetic_uk": "/ˈɪntərɪm/",
+  "phonetic_us": "/ˈɪntərɪm/",
+  "meaning_zh": "临时的；过渡期的；过渡时期；临时安排",
+  "meaning_en": "Temporary, used until something permanent is arranged.",
+  "examples": [
+   {
+    "en": "She was appointed as the interim manager.",
+    "zh": "她被任命为临时经理。"
+   },
+   {
+    "en": "The interim report will be released next month.",
+    "zh": "中期报告将于下个月发布。"
+   },
+   {
+    "en": "We need an interim solution while waiting for the final plan.",
+    "zh": "在等待最终方案期间，我们需要一个临时解决方案。"
+   }
+  ],
+  "memory_tip": "inter-（在……之间）+ -im，源自拉丁语 interim（在此期间），联想 intermediate（中间的）同源；常见搭配：interim manager 临时经理；interim report 中期报告；interim solution 临时方案；in the interim 在此期间。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "excursion",
+  "seq": 202,
+  "word": "excursion",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ɪkˈskɜːʃn/",
+  "phonetic_us": "/ɪkˈskɜːrʃn/",
+  "meaning_zh": "远足；短途旅行；游览；偏离",
+  "meaning_en": "A short trip, usually for pleasure or education.",
+  "examples": [
+   {
+    "en": "Our class went on an excursion to the museum yesterday.",
+    "zh": "我们班昨天去博物馆参观了。"
+   },
+   {
+    "en": "The travel agency offers day excursions around the city.",
+    "zh": "这家旅行社提供市内一日游。"
+   },
+   {
+    "en": "The weekend excursion to the mountains was very relaxing.",
+    "zh": "周末去山里的短途旅行非常放松。"
+   }
+  ],
+  "memory_tip": "ex-（出）+ curs（跑、行程，源自 course）+ -ion，字面“跑出去”，即短途出游；常见搭配：go on an excursion 去远足/游览；day excursion 一日游；school excursion 学校组织的短途旅行；excursion ticket 游览票。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "remedy",
+  "seq": 203,
+  "word": "remedy",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/ˈremədi/",
+  "phonetic_us": "/ˈremədi/",
+  "meaning_zh": "治疗法；补救办法；药品；补救；纠正",
+  "meaning_en": "A treatment or solution that makes a problem or illness better.",
+  "examples": [
+   {
+    "en": "Rest is the best remedy for a cold.",
+    "zh": "休息是治疗感冒的最好办法。"
+   },
+   {
+    "en": "The government is looking for a remedy to unemployment.",
+    "zh": "政府正在寻找解决失业问题的办法。"
+   },
+   {
+    "en": "We need to remedy the situation as soon as possible.",
+    "zh": "我们需要尽快补救这一局面。"
+   }
+  ],
+  "memory_tip": "re-（再）+ med-（治疗，同 medicine/medical 的词根），即“再治疗、补救”；常见搭配：remedy for sth. 针对某事的补救办法；home remedy 家庭偏方；remedy the problem/situation 补救问题/局面；find a remedy 找到解决办法。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "defer",
+  "seq": 204,
+  "word": "defer",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/dɪˈfɜː(r)/",
+  "phonetic_us": "/dɪˈfɜːr/",
+  "meaning_zh": "推迟；延期；顺从，听从",
+  "meaning_en": "To delay something until a later time; to accept someone else's opinion or decision.",
+  "examples": [
+   {
+    "en": "We decided to defer the meeting until next Monday because several colleagues were on leave.",
+    "zh": "由于几位同事在休假，我们决定把会议推迟到下周一。"
+   },
+   {
+    "en": "He deferred his trip to Shanghai until the project was finished.",
+    "zh": "他把去上海的行程推迟到项目结束之后。"
+   },
+   {
+    "en": "On technical issues, I usually defer to our senior engineer.",
+    "zh": "在技术问题上，我通常会听从资深工程师的意见。"
+   }
+  ],
+  "memory_tip": "词根拆解：de-（向下、离开）+ fer（携带、带来）→ 把事情“带走、推开”，即推迟。搭配：defer sth until…（把某事推迟到……）、defer to sb（顺从某人）、defer a decision（推迟决定）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "amend",
+  "seq": 205,
+  "word": "amend",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/əˈmend/",
+  "phonetic_us": "/əˈmend/",
+  "meaning_zh": "修改；修订；改善",
+  "meaning_en": "To make a small change to a law, document, or plan in order to improve it.",
+  "examples": [
+   {
+    "en": "The company amended its leave policy to allow more flexible working hours.",
+    "zh": "公司修改了休假政策，允许更灵活的工作时间。"
+   },
+   {
+    "en": "Please amend the contract before you sign it and send it back to us.",
+    "zh": "请在签署前修改合同，再寄回给我们。"
+   },
+   {
+    "en": "He amended his report after finding a mistake in the data.",
+    "zh": "他发现数据有误后，修改了报告。"
+   }
+  ],
+  "memory_tip": "a-（加强）+ mend（修理、改正）→ “改正”就是修改。联想 mend 修补衣服，amend 修补文件或法律。搭配：amend a law/contract/report（修改法律/合同/报告）、amend sth to do sth。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "splurge",
+  "seq": 206,
+  "word": "splurge",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/splɜːdʒ/",
+  "phonetic_us": "/splɜːrdʒ/",
+  "meaning_zh": "挥霍；大肆花钱；奢侈消费",
+  "meaning_en": "To spend a lot of money on something expensive, especially for pleasure.",
+  "examples": [
+   {
+    "en": "After getting her first salary, she splurged on a designer bag.",
+    "zh": "拿到第一份工资后，她花大价钱买了一个名牌包。"
+   },
+   {
+    "en": "We don't usually eat out, but we decided to splurge on a nice dinner for our anniversary.",
+    "zh": "我们平时很少外出吃饭，但决定在结婚纪念日奢侈一把，吃顿好的。"
+   },
+   {
+    "en": "That trip was a real splurge, but it was worth every penny.",
+    "zh": "那次旅行确实很奢侈，但每一分钱都花得值。"
+   }
+  ],
+  "memory_tip": "联想发音像 spend + large 的混合，想象钱包“噗”一下瘪了。搭配：splurge on sth（在某物上大手大脚花钱）、a splurge（一次奢侈消费）。注意 splurge 常带愉悦感，不是贬义的浪费。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "flourish",
+  "seq": 207,
+  "word": "flourish",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈflʌrɪʃ/",
+  "phonetic_us": "/ˈflɜːrɪʃ/",
+  "meaning_zh": "繁荣；兴旺；茁壮成长；挥舞",
+  "meaning_en": "To grow, develop, and be successful; to wave something in a lively, showy way.",
+  "examples": [
+   {
+    "en": "Small businesses can flourish when the local economy is strong.",
+    "zh": "当地经济强劲时，小企业也能蓬勃发展。"
+   },
+   {
+    "en": "She flourished in her new job and was promoted within a year.",
+    "zh": "她在新工作中如鱼得水，不到一年就升职了。"
+   },
+   {
+    "en": "He flourished the letter in front of us as proof of his success.",
+    "zh": "他在我们面前挥舞着那封信，作为自己成功的证明。"
+   }
+  ],
+  "memory_tip": "词根 flor-（花）→ 像花一样盛开、繁茂。联想 flower 花，flourish 就是“开花结果、兴旺”。搭配：flourish in…（在……中茁壮成长）、business flourishes（生意兴隆）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "haggle",
+  "seq": 208,
+  "word": "haggle",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈhæɡl/",
+  "phonetic_us": "/ˈhæɡl/",
+  "meaning_zh": "讨价还价；争论价格",
+  "meaning_en": "To argue about the price of something for a long time before agreeing to buy it.",
+  "examples": [
+   {
+    "en": "In the market, my mother always haggles over the price of vegetables.",
+    "zh": "在菜市场，我妈妈买菜时总要讨价还价。"
+   },
+   {
+    "en": "We haggled for half an hour before the seller finally agreed to a lower price.",
+    "zh": "我们讨价还价了半小时，卖家最终才同意降价。"
+   },
+   {
+    "en": "Don't waste time haggling over such a small amount.",
+    "zh": "别为这么一点小钱讨价还价了。"
+   }
+  ],
+  "memory_tip": "联想 haggle 发音像“哈格尔”，想象市场里双方争来争去。搭配：haggle over/about the price（就价格讨价还价）、haggle with sb（与某人讨价还价）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "stipulate",
+  "seq": 209,
+  "word": "stipulate",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈstɪpjʊleɪt/",
+  "phonetic_us": "/ˈstɪpjəleɪt/",
+  "meaning_zh": "规定；约定；明确要求",
+  "meaning_en": "To state clearly that something must be done as part of an agreement or law.",
+  "examples": [
+   {
+    "en": "The contract stipulates that payment must be made within 30 days.",
+    "zh": "合同规定，必须在30天内付款。"
+   },
+   {
+    "en": "The new policy stipulates that all employees must wear ID badges at work.",
+    "zh": "新规定明确要求所有员工上班时必须佩戴工牌。"
+   },
+   {
+    "en": "She stipulated in her will that the house should go to her daughter.",
+    "zh": "她在遗嘱中明确规定，房子归女儿所有。"
+   }
+  ],
+  "memory_tip": "词根 stipul-（约定、条款）→ 合同里白纸黑字的“条款”。联想 stipulation 名词“规定、条款”。搭配：stipulate that…（规定……）、be stipulated in the contract（在合同中规定）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "brisk",
+  "seq": 210,
+  "word": "brisk",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/brɪsk/",
+  "phonetic_us": "/brɪsk/",
+  "meaning_zh": "轻快的；敏捷的；繁忙的；爽快的",
+  "meaning_en": "Quick, energetic, and efficient; busy and lively.",
+  "examples": [
+   {
+    "en": "We went for a brisk walk after lunch to get some fresh air.",
+    "zh": "午饭后我们去快步走了走，呼吸一下新鲜空气。"
+   },
+   {
+    "en": "Business has been brisk since the shop opened a new branch downtown.",
+    "zh": "自从这家店在市中心开了分店，生意一直很红火。"
+   },
+   {
+    "en": "She gave a brisk nod and went straight back to work.",
+    "zh": "她利落地一点头，便径直回去工作了。"
+   }
+  ],
+  "memory_tip": "联想 brisk 像 bring + quick，节奏快、干脆利落。搭配：brisk walk（快步走）、brisk business/trade（生意兴隆）、brisk pace（轻快的步伐）。反义词：slow, sluggish。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "dubious",
+  "seq": 211,
+  "word": "dubious",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/ˈdjuːbiəs/",
+  "phonetic_us": "/ˈduːbiəs/",
+  "meaning_zh": "可疑的；怀疑的；不确定的",
+  "meaning_en": "Doubtful or uncertain; probably not honest or trustworthy.",
+  "examples": [
+   {
+    "en": "I'm dubious about whether this plan will really work.",
+    "zh": "我怀疑这个计划是否真的行得通。"
+   },
+   {
+    "en": "The company received a dubious email asking for bank details, so we reported it at once.",
+    "zh": "公司收到一封可疑邮件索要银行信息，我们立即上报了。"
+   },
+   {
+    "en": "He gave a dubious excuse for being late again.",
+    "zh": "他又找了一个令人怀疑的借口来解释迟到。"
+   }
+  ],
+  "memory_tip": "词根 dubi-（怀疑，源自拉丁语 dubius“不确定”）+ -ous（形容词后缀）→ “充满怀疑的”。联想 doubt 怀疑。搭配：be dubious about sth（对某事持怀疑态度）、a dubious reputation（可疑的名声）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "perk",
+  "seq": 212,
+  "word": "perk",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/pɜːk/",
+  "phonetic_us": "/pɜːrk/",
+  "meaning_zh": "额外福利；补贴；振作起来",
+  "meaning_en": "An extra benefit that comes with a job; to become more cheerful or lively (perk up).",
+  "examples": [
+   {
+    "en": "Free lunch and flexible hours are some of the best perks of this job.",
+    "zh": "免费午餐和弹性工作时间是这份工作最好的福利之一。"
+   },
+   {
+    "en": "One perk of working from home is that you can save time on commuting.",
+    "zh": "居家办公的一大好处就是可以节省通勤时间。"
+   },
+   {
+    "en": "A cup of coffee in the morning always perks me up before work.",
+    "zh": "早上喝一杯咖啡总能让我在工作前振作起来。"
+   }
+  ],
+  "memory_tip": "perk 是 perquisite（额外待遇）的缩写，记住“perk = 额外好处”。搭配：perks of the job（工作的福利）、job perks（工作津贴）、perk up（振作起来、精神起来）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "outsource",
+  "seq": 213,
+  "word": "outsource",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈaʊtsɔːs/",
+  "phonetic_us": "/ˈaʊtsɔːrs/",
+  "meaning_zh": "外包；把……外包出去",
+  "meaning_en": "To pay another company to do work that your own company used to do.",
+  "examples": [
+   {
+    "en": "Many companies outsource their customer service to save costs.",
+    "zh": "许多公司把客服外包出去以节省成本。"
+   },
+   {
+    "en": "We decided to outsource the design work to a professional studio.",
+    "zh": "我们决定把设计工作外包给一家专业工作室。"
+   },
+   {
+    "en": "Outsourcing IT support allows our team to focus on product development.",
+    "zh": "把IT支持外包出去，能让我们的团队专注于产品开发。"
+   }
+  ],
+  "memory_tip": "拆解：out（外面）+ source（来源）→ 把工作的“来源”放到外面，即外包。反义：in-house（内部完成）。搭配：outsource sth to sb/sth（把某事外包给某人/某公司）、outsource manufacturing/customer service。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "rehearse",
+  "seq": 214,
+  "word": "rehearse",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/rɪˈhɜːs/",
+  "phonetic_us": "/rɪˈhɜːrs/",
+  "meaning_zh": "排练；演习；练习；复述",
+  "meaning_en": "to practise a performance or speech before presenting it",
+  "examples": [
+   {
+    "en": "We need to rehearse the presentation three times before the client meeting.",
+    "zh": "我们需要在客户会议前把演示排练三遍。"
+   },
+   {
+    "en": "The orchestra rehearsed the new piece all afternoon.",
+    "zh": "乐团整个下午都在排练这首新曲子。"
+   },
+   {
+    "en": "She rehearsed what she wanted to say in the interview on the way to the office.",
+    "zh": "在去公司的路上，她反复练习了面试时想说的话。"
+   }
+  ],
+  "memory_tip": "re-（再次）+ hear（听）→ 反复听、反复练，引申为排练；联想“re-表示重复”，排练就是重复练习。常见搭配：rehearse a speech / presentation / play 排练演讲／演示／戏剧；rehearse for the exam 备考演练。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "threshold",
+  "seq": 215,
+  "word": "threshold",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈθreʃhəʊld/",
+  "phonetic_us": "/ˈθreʃhoʊld/",
+  "meaning_zh": "门槛；临界点；开端；阈值",
+  "meaning_en": "the point at which something begins or changes; the entrance to a room or building",
+  "examples": [
+   {
+    "en": "The new policy raises the income threshold for tax relief.",
+    "zh": "新政策提高了税收减免的收入门槛。"
+   },
+   {
+    "en": "She paused at the threshold of the meeting room, took a deep breath, and walked in.",
+    "zh": "她在会议室门口停顿了一下，深吸一口气走了进去。"
+   },
+   {
+    "en": "We are on the threshold of a major breakthrough in clean energy.",
+    "zh": "我们正处在清洁能源重大突破的前夕。"
+   }
+  ],
+  "memory_tip": "thresh-（打谷、踩踏）+ -old → 门槛是经常被踩踏的地方，由“门槛”引申为“起点、临界值”。常见搭配：on the threshold of... 处于……的开端；threshold level 临界水平；pain threshold 痛阈。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "defect",
+  "seq": 216,
+  "word": "defect",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/ˈdiːfekt/",
+  "phonetic_us": "/ˈdiːfekt/",
+  "meaning_zh": "缺陷；缺点；瑕疵；叛变；脱离",
+  "meaning_en": "a fault or imperfection in something; to leave a group or country",
+  "examples": [
+   {
+    "en": "The phone was returned because of a manufacturing defect.",
+    "zh": "这部手机因制造缺陷被退回了。"
+   },
+   {
+    "en": "The quality team found a minor defect in the packaging.",
+    "zh": "质检团队发现包装上有一个小瑕疵。"
+   },
+   {
+    "en": "A small defect in the plan could cause serious problems later.",
+    "zh": "计划中的一个小缺陷日后可能引发严重问题。"
+   }
+  ],
+  "memory_tip": "de-（向下、偏离）+ fect（做）→ 做偏了、做坏了，就是缺陷；联想 defect ≈ imperfect（不完美的）。常见搭配：a defect in... ……中的缺陷；defective product 有缺陷的产品；manufacturing defect 制造缺陷。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "lavish",
+  "seq": 217,
+  "word": "lavish",
+  "part_of_speech": "adj./v.",
+  "phonetic_uk": "/ˈlævɪʃ/",
+  "phonetic_us": "/ˈlævɪʃ/",
+  "meaning_zh": "奢华的；慷慨的；大量的；挥霍",
+  "meaning_en": "generous or extravagant in spending or giving",
+  "examples": [
+   {
+    "en": "The company held a lavish party to celebrate its tenth anniversary.",
+    "zh": "公司举办了一场奢华的派对庆祝十周年。"
+   },
+   {
+    "en": "She was lavish with her praise for the new intern's work.",
+    "zh": "她对新实习生的工作不吝赞美。"
+   },
+   {
+    "en": "They spent a lavish amount of money decorating the new office.",
+    "zh": "他们花了大笔钱装修新办公室。"
+   }
+  ],
+  "memory_tip": "联想 lava（熔岩）喷涌而出 → 花钱如流水、大方奢华；lavish 既可形容花钱奢华，也可形容赞美慷慨。常见搭配：lavish party / lifestyle 奢华派对／生活方式；lavish praise 慷慨赞美；lavish money on... 在……上大手大脚。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "curb",
+  "seq": 218,
+  "word": "curb",
+  "part_of_speech": "v./n.",
+  "phonetic_uk": "/kɜːb/",
+  "phonetic_us": "/kɜːrb/",
+  "meaning_zh": "控制；抑制；路边；马路牙子",
+  "meaning_en": "to control or limit something; the edge of a pavement",
+  "examples": [
+   {
+    "en": "The government introduced new rules to curb rising prices.",
+    "zh": "政府出台新规以抑制不断上涨的物价。"
+   },
+   {
+    "en": "She tried hard to curb her impatience during the long meeting.",
+    "zh": "在漫长的会议中，她努力克制自己的不耐烦。"
+   },
+   {
+    "en": "We need to curb spending if we want to save for the new project.",
+    "zh": "如果想为新项目存钱，我们需要控制开支。"
+   }
+  ],
+  "memory_tip": "联想 curb 像“勒住缰绳、踩刹车” → 把失控的东西控制住；c 开头，联想 control（控制），两者都表示限制。常见搭配：curb inflation / spending / pollution 控制通货膨胀／开支／污染；curb one's temper 克制脾气。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "ample",
+  "seq": 219,
+  "word": "ample",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/ˈæmpl/",
+  "phonetic_us": "/ˈæmpl/",
+  "meaning_zh": "充足的；足够的；宽敞的",
+  "meaning_en": "enough or more than enough; plentiful",
+  "examples": [
+   {
+    "en": "We have ample time to finish the report before Friday.",
+    "zh": "我们有充足的时间在周五前完成报告。"
+   },
+   {
+    "en": "The new office provides ample space for the whole team.",
+    "zh": "新办公室为整个团队提供了宽敞的空间。"
+   },
+   {
+    "en": "There is ample evidence that regular exercise improves health.",
+    "zh": "有充分证据表明定期锻炼有益健康。"
+   }
+  ],
+  "memory_tip": "词根 ampl-（大、宽），如 amplify（放大）→ 数量大、空间宽就是充足的；联想 ample ≈ plenty（充足）。常见搭配：ample time / space / evidence 充足的时间／空间／证据；ample opportunity 充分的机会。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "versatile",
+  "seq": 220,
+  "word": "versatile",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/ˈvɜːsətaɪl/",
+  "phonetic_us": "/ˈvɜːrsətəl/",
+  "meaning_zh": "多才多艺的；多功能的；通用的",
+  "meaning_en": "able to do many different things well; useful in many ways",
+  "examples": [
+   {
+    "en": "She is a versatile employee who can handle design, writing, and customer service.",
+    "zh": "她是一名多才多艺的员工，能胜任设计、写作和客服工作。"
+   },
+   {
+    "en": "This versatile tool can be used for cutting, measuring, and opening bottles.",
+    "zh": "这款多功能工具可用于切割、测量和开瓶。"
+   },
+   {
+    "en": "A versatile jacket is perfect for both work and travel.",
+    "zh": "一件百搭的外套非常适合工作和旅行。"
+   }
+  ],
+  "memory_tip": "vers-（转）+ -atile → 能转向多个方面，就是多才多艺、多功能的；词根 vers- 如 reverse、convert 都含“转”的意思。常见搭配：versatile actor / tool / material 多才多艺的演员／多功能工具／通用材料；be versatile in... 在……方面多才多艺。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "wary",
+  "seq": 221,
+  "word": "wary",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/ˈweəri/",
+  "phonetic_us": "/ˈweri/",
+  "meaning_zh": "警惕的；谨慎的；提防的",
+  "meaning_en": "careful because you think something may be dangerous or harmful",
+  "examples": [
+   {
+    "en": "Be wary of emails asking for your password.",
+    "zh": "要警惕索要密码的邮件。"
+   },
+   {
+    "en": "Investors are wary of putting money into the unstable market.",
+    "zh": "投资者对向不稳定的市场投钱持谨慎态度。"
+   },
+   {
+    "en": "She was wary about signing the contract without reading it carefully.",
+    "zh": "她对没仔细阅读就签合同一事十分谨慎。"
+   }
+  ],
+  "memory_tip": "wary 联想 aware（意识到的）→ 时刻意识到危险，就是警惕的；它与 warn（警告）同源，看到警告就要保持 wary。常见搭配：be wary of... 警惕……；be wary about... 对……谨慎；remain wary 保持警惕。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "foster",
+  "seq": 222,
+  "word": "foster",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈfɒstə/",
+  "phonetic_us": "/ˈfɔːstər/",
+  "meaning_zh": "培养；促进；抚养；收养",
+  "meaning_en": "to encourage the development of something; to raise a child who is not your own",
+  "examples": [
+   {
+    "en": "The manager tries to foster a culture of teamwork in the office.",
+    "zh": "经理努力在办公室培养团队合作的文化。"
+   },
+   {
+    "en": "Good communication can foster trust between colleagues.",
+    "zh": "良好的沟通能促进同事之间的信任。"
+   },
+   {
+    "en": "The program aims to foster creativity among young students.",
+    "zh": "该项目旨在培养年轻学生的创造力。"
+   }
+  ],
+  "memory_tip": "foster 联想 food（食物）→ 喂养、抚养长大，引申为培养、促进；词根 fost- 与 feed（喂养）同源。常见搭配：foster creativity / trust / cooperation 培养创造力／促进信任／合作；foster a child 抚养孩子。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "incur",
+  "seq": 223,
+  "word": "incur",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ɪnˈkɜː/",
+  "phonetic_us": "/ɪnˈkɜːr/",
+  "meaning_zh": "招致；遭受；产生（费用、损失等）",
+  "meaning_en": "to experience something unpleasant as a result of your actions; to become liable for costs",
+  "examples": [
+   {
+    "en": "The company incurred huge losses during the economic downturn.",
+    "zh": "公司在经济低迷期间遭受了巨大损失。"
+   },
+   {
+    "en": "Please avoid incurring extra charges by paying on time.",
+    "zh": "请按时付款，避免产生额外费用。"
+   },
+   {
+    "en": "He incurred the boss's anger by missing the deadline.",
+    "zh": "他因错过截止日期招致了老板的愤怒。"
+   }
+  ],
+  "memory_tip": "in-（进入）+ cur（跑）→ （坏事）跑进来、惹上身，就是招致、遭受；词根 cur- 如 occur、current 都含“跑、发生”的意思。常见搭配：incur losses / costs / debts 遭受损失／产生费用／负债；incur sb.'s anger 招致某人的愤怒。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "resent",
+  "seq": 224,
+  "word": "resent",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/rɪˈzent/",
+  "phonetic_us": "/rɪˈzent/",
+  "meaning_zh": "怨恨；愤恨；对……不满",
+  "meaning_en": "to feel angry or upset about something unfair",
+  "examples": [
+   {
+    "en": "She resented being passed over for promotion.",
+    "zh": "她对自己在晋升中被忽视感到愤恨。"
+   },
+   {
+    "en": "He resented his colleague taking credit for his work.",
+    "zh": "他怨恨同事抢了他的功劳。"
+   },
+   {
+    "en": "I don't resent criticism, but I do resent being treated unfairly.",
+    "zh": "我不介意批评，但我无法忍受被不公平对待。"
+   }
+  ],
+  "memory_tip": "词根拆解：re-（回）+ sent（sentire，感觉）→ 反复在心里感觉、不满 → 怨恨。常见搭配：resent doing sth. 怨恨做某事；resent sb. for sth. 因某事怨恨某人。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "compel",
+  "seq": 225,
+  "word": "compel",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/kəmˈpel/",
+  "phonetic_us": "/kəmˈpel/",
+  "meaning_zh": "迫使；强迫；使不得不",
+  "meaning_en": "to force someone to do something",
+  "examples": [
+   {
+    "en": "The new rules compel companies to disclose more information.",
+    "zh": "新规定迫使企业披露更多信息。"
+   },
+   {
+    "en": "His conscience compelled him to tell the truth.",
+    "zh": "他的良心迫使他说出真相。"
+   },
+   {
+    "en": "She felt compelled to apologize after the misunderstanding.",
+    "zh": "误会之后，她觉得不得不道歉。"
+   }
+  ],
+  "memory_tip": "词根拆解：com-（一起）+ pel（推）→ 一起推、逼着走 → 迫使。常见搭配：compel sb. to do sth. 迫使某人做某事；feel compelled to do sth. 觉得不得不做某事。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "overhaul",
+  "seq": 226,
+  "word": "overhaul",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/ˌəʊvəˈhɔːl/",
+  "phonetic_us": "/ˌoʊvərˈhɔːl/",
+  "meaning_zh": "彻底检修；全面改革；大修",
+  "meaning_en": "to examine and repair, or completely change something",
+  "examples": [
+   {
+    "en": "The company plans to overhaul its hiring process.",
+    "zh": "公司计划全面改革招聘流程。"
+   },
+   {
+    "en": "The mechanic overhauled the engine before the long trip.",
+    "zh": "出发长途旅行前，修理工对发动机进行了彻底检修。"
+   },
+   {
+    "en": "The government announced a major overhaul of the tax system.",
+    "zh": "政府宣布对税收制度进行重大改革。"
+   }
+  ],
+  "memory_tip": "词根拆解：over（彻底）+ haul（拉、拖）→ 把东西彻底拉出来检查 → 大修、全面改革。常见搭配：overhaul a system/process 全面改革制度/流程；a complete overhaul 彻底检修/改革。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "morale",
+  "seq": 227,
+  "word": "morale",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/məˈrɑːl/",
+  "phonetic_us": "/məˈræl/",
+  "meaning_zh": "士气；斗志；精神面貌",
+  "meaning_en": "the confidence and enthusiasm of a group of people",
+  "examples": [
+   {
+    "en": "The team's morale improved after the first win.",
+    "zh": "首场胜利后，团队士气有所提升。"
+   },
+   {
+    "en": "Low pay and long hours can damage staff morale.",
+    "zh": "低薪和长时间工作会损害员工士气。"
+   },
+   {
+    "en": "The manager tried to boost morale by praising everyone's efforts.",
+    "zh": "经理通过表扬每个人的努力来提振士气。"
+   }
+  ],
+  "memory_tip": "联想：与 moral（道德的）同源，词根 mor-（习俗、精神）→ 一个群体的精神状态就是士气。常见搭配：boost/lift morale 提振士气；high/low morale 士气高昂/低落。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "linger",
+  "seq": 228,
+  "word": "linger",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈlɪŋɡə(r)/",
+  "phonetic_us": "/ˈlɪŋɡər/",
+  "meaning_zh": "逗留；徘徊；持续；留存",
+  "meaning_en": "to stay somewhere longer than expected; to remain",
+  "examples": [
+   {
+    "en": "She lingered in the bookstore long after it started to rain.",
+    "zh": "雨开始下后，她还在书店里逗留了很久。"
+   },
+   {
+    "en": "The smell of coffee lingered in the kitchen all morning.",
+    "zh": "咖啡的香味在厨房里弥漫了一整个上午。"
+   },
+   {
+    "en": "Don't linger over your mistakes — learn from them and move on.",
+    "zh": "不要沉溺于错误，吸取教训继续前进。"
+   }
+  ],
+  "memory_tip": "联想：linger 与 long（长）发音相近 → 时间拖长、逗留不走。常见搭配：linger over sth. 沉溺于/细细品味某事；linger on 持续存在；linger in the memory 萦绕心头。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "hoard",
+  "seq": 229,
+  "word": "hoard",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/hɔːd/",
+  "phonetic_us": "/hɔːrd/",
+  "meaning_zh": "囤积；储藏；积攒",
+  "meaning_en": "to collect and store large amounts of something, often secretly",
+  "examples": [
+   {
+    "en": "People began to hoard food and masks during the shortage.",
+    "zh": "短缺期间，人们开始囤积食物和口罩。"
+   },
+   {
+    "en": "He hoarded old newspapers in his garage for years.",
+    "zh": "他多年来在车库里囤积旧报纸。"
+   },
+   {
+    "en": "The company was accused of hoarding cash instead of investing it.",
+    "zh": "该公司被指责囤积现金而不投资。"
+   }
+  ],
+  "memory_tip": "联想：hoard 与 board（木板）谐音，想象把东西藏在木板后面囤起来。常见搭配：hoard food/supplies 囤积食物/物资；a hoard of sth. 一大堆某物。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "stroll",
+  "seq": 230,
+  "word": "stroll",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/strəʊl/",
+  "phonetic_us": "/stroʊl/",
+  "meaning_zh": "散步；闲逛；漫步",
+  "meaning_en": "to walk slowly and in a relaxed way",
+  "examples": [
+   {
+    "en": "They strolled along the river after dinner.",
+    "zh": "晚饭后他们沿着河边散步。"
+   },
+   {
+    "en": "I enjoy taking a stroll through the park on weekends.",
+    "zh": "我喜欢周末在公园里散步。"
+   },
+   {
+    "en": "She strolled into the office with a cup of coffee.",
+    "zh": "她端着一杯咖啡悠闲地走进办公室。"
+   }
+  ],
+  "memory_tip": "联想：stroll 可看作 st- + roll（滚动）→ 像慢慢滚动着走 → 悠闲散步。常见搭配：take/have a stroll 散步；stroll along/down 沿着……漫步。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "tuck",
+  "seq": 231,
+  "word": "tuck",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/tʌk/",
+  "phonetic_us": "/tʌk/",
+  "meaning_zh": "塞进；掖好；藏入；卷起",
+  "meaning_en": "to push or fold something into a small space",
+  "examples": [
+   {
+    "en": "He tucked his shirt into his trousers before the meeting.",
+    "zh": "开会前他把衬衫塞进裤子里。"
+   },
+   {
+    "en": "She tucked the blanket around her baby carefully.",
+    "zh": "她小心翼翼地把毯子掖好盖在宝宝身上。"
+   },
+   {
+    "en": "The restaurant is tucked away in a quiet alley.",
+    "zh": "这家餐厅藏在一条安静的小巷里。"
+   }
+  ],
+  "memory_tip": "联想：tuck in 是“把被角掖好”的动作，想象把东西塞进、掖好。常见搭配：tuck in 塞进；掖好；tuck away 藏起来；tuck into 大口吃。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "shrug",
+  "seq": 232,
+  "word": "shrug",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/ʃrʌɡ/",
+  "phonetic_us": "/ʃrʌɡ/",
+  "meaning_zh": "耸肩；耸肩表示不知道/不在乎",
+  "meaning_en": "to raise your shoulders to show you don't know or don't care",
+  "examples": [
+   {
+    "en": "He just shrugged when I asked who broke the printer.",
+    "zh": "当我问是谁弄坏打印机时，他只是耸了耸肩。"
+   },
+   {
+    "en": "She shrugged her shoulders and said it didn't matter.",
+    "zh": "她耸耸肩说没关系。"
+   },
+   {
+    "en": "The manager shrugged off the criticism and moved on.",
+    "zh": "经理对批评不以为意，继续往前走。"
+   }
+  ],
+  "memory_tip": "联想：shrug 发音似“耸”，想象肩膀一耸表示无奈、不知道。常见搭配：shrug one's shoulders 耸肩；shrug off 对……不屑一顾；shrug sth. off 摆脱某事。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "nudge",
+  "seq": 233,
+  "word": "nudge",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/nʌdʒ/",
+  "phonetic_us": "/nʌdʒ/",
+  "meaning_zh": "轻推；用肘轻碰；催促；推动",
+  "meaning_en": "to push someone gently, often with your elbow, to get their attention",
+  "examples": [
+   {
+    "en": "She nudged me and whispered that the meeting had started.",
+    "zh": "她轻轻碰了我一下，小声说会议开始了。"
+   },
+   {
+    "en": "The new policy nudged more people to save for retirement.",
+    "zh": "新政策推动更多人为退休储蓄。"
+   },
+   {
+    "en": "He gave his friend a gentle nudge to remind him of the deadline.",
+    "zh": "他轻轻推了朋友一下，提醒他截止日期。"
+   }
+  ],
+  "memory_tip": "联想：nudge 像“嗯，推一下”，用手肘轻轻一碰提醒对方。常见搭配：nudge sb. 轻推某人；give sb. a nudge 给某人一点推动/提醒；nudge sb. into doing sth. 促使某人做某事。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "clutter",
+  "seq": 234,
+  "word": "clutter",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/ˈklʌtə(r)/",
+  "phonetic_us": "/ˈklʌtər/",
+  "meaning_zh": "杂乱的东西；凌乱；使凌乱；塞满",
+  "meaning_en": "a messy collection of things; to fill a space untidily",
+  "examples": [
+   {
+    "en": "Please clear the clutter off your desk before the meeting.",
+    "zh": "开会前请把桌上的杂物清理干净。"
+   },
+   {
+    "en": "Old emails and files clutter up my inbox every day.",
+    "zh": "旧邮件和文件每天都把我的收件箱塞得满满的。"
+   },
+   {
+    "en": "She finally decluttered her closet and donated half of her clothes.",
+    "zh": "她终于整理了衣柜，把一半衣服都捐了出去。"
+   }
+  ],
+  "memory_tip": "联想：clutter 听起来像东西“咔啦咔啦”堆在一起；与 clot（团块）相关。常见搭配：clear the clutter（清理杂物）、clutter up（塞满）、declutter（整理收纳）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "leverage",
+  "seq": 235,
+  "word": "leverage",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/ˈliːvərɪdʒ/",
+  "phonetic_us": "/ˈlevərɪdʒ/",
+  "meaning_zh": "杠杆作用；影响力；优势；充分利用；撬动",
+  "meaning_en": "the power to influence others; to use a resource to get maximum advantage",
+  "examples": [
+   {
+    "en": "We can leverage our large user base to launch the new product.",
+    "zh": "我们可以利用庞大的用户群来推出新产品。"
+   },
+   {
+    "en": "Good negotiation skills give you more leverage in salary talks.",
+    "zh": "良好的谈判技巧能让你在薪资谈判中更有优势。"
+   },
+   {
+    "en": "The startup used social media as leverage to attract investors.",
+    "zh": "这家初创公司利用社交媒体吸引投资者。"
+   }
+  ],
+  "memory_tip": "词根 lever（杠杆）+-age，联想“用杠杆撬动大石头”——小投入，大影响。常见搭配：leverage sth to do sth（利用某物做某事）、have leverage over sb（对某人有影响力）、financial leverage（财务杠杆）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "pivot",
+  "seq": 236,
+  "word": "pivot",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/ˈpɪvət/",
+  "phonetic_us": "/ˈpɪvət/",
+  "meaning_zh": "支点；枢轴；中心点；转型；迅速转变方向",
+  "meaning_en": "a central point on which something turns; to change direction or strategy",
+  "examples": [
+   {
+    "en": "After the market changed, the company decided to pivot to online services.",
+    "zh": "市场变化后，公司决定转型做线上服务。"
+   },
+   {
+    "en": "She pivoted her career from teaching to product design.",
+    "zh": "她把职业方向从教学转向了产品设计。"
+   },
+   {
+    "en": "The whole project pivots on getting approval this week.",
+    "zh": "整个项目能否推进，关键就看本周能否获批。"
+   }
+  ],
+  "memory_tip": "联想：pivot 像篮球运动员以一只脚为轴心转身——原地转身、换个方向。常见搭配：pivot to sth（转向某事）、pivot on/around sth（以某事为关键）、a major pivot（重大转型）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "grumble",
+  "seq": 237,
+  "word": "grumble",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/ˈɡrʌmbl/",
+  "phonetic_us": "/ˈɡrʌmbl/",
+  "meaning_zh": "抱怨；发牢骚；咕哝；抱怨声",
+  "meaning_en": "to complain quietly in a bad-tempered way",
+  "examples": [
+   {
+    "en": "He grumbled about the long commute every morning.",
+    "zh": "他每天早上都抱怨通勤时间太长。"
+   },
+   {
+    "en": "Stop grumbling and just finish the report.",
+    "zh": "别再发牢骚了，赶紧把报告写完。"
+   },
+   {
+    "en": "There were a few grumbles about the new office rules.",
+    "zh": "对于新的办公室规定，大家有些抱怨。"
+   }
+  ],
+  "memory_tip": "联想：gr- 开头像低声“咕噜咕噜”地嘟囔，-umble 让声音含糊不清。常见搭配：grumble about sth（抱怨某事）、grumble at sb（对某人发牢骚）、a grumble（一次抱怨）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "fidget",
+  "seq": 238,
+  "word": "fidget",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/ˈfɪdʒɪt/",
+  "phonetic_us": "/ˈfɪdʒɪt/",
+  "meaning_zh": "坐立不安；烦躁地动来动去；摆弄",
+  "meaning_en": "to keep moving restlessly because you are nervous or bored",
+  "examples": [
+   {
+    "en": "He kept fidgeting with his pen during the interview.",
+    "zh": "面试时他不停地摆弄手中的笔。"
+   },
+   {
+    "en": "The kids started to fidget after sitting for an hour.",
+    "zh": "坐了一个小时后，孩子们开始坐不住了。"
+   },
+   {
+    "en": "Try not to fidget when you are waiting for the results.",
+    "zh": "等结果的时候尽量别坐立不安。"
+   }
+  ],
+  "memory_tip": "联想：fidget 发音短促跳跃，像手指不停敲桌子、抖腿的样子。常见搭配：fidget with sth（摆弄某物）、fidget in one's seat（在座位上扭来扭去）、stop fidgeting（别乱动）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "binge",
+  "seq": 239,
+  "word": "binge",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/bɪndʒ/",
+  "phonetic_us": "/bɪndʒ/",
+  "meaning_zh": "狂欢；暴饮暴食；放纵；追剧",
+  "meaning_en": "a short period of doing too much of something, especially eating or drinking",
+  "examples": [
+   {
+    "en": "I spent the whole weekend binge-watching the new drama.",
+    "zh": "我整个周末都在追那部新剧。"
+   },
+   {
+    "en": "Stress sometimes makes people binge on junk food late at night.",
+    "zh": "压力有时会让人深夜暴吃垃圾食品。"
+   },
+   {
+    "en": "After the exam, we went on a shopping binge.",
+    "zh": "考试结束后，我们去疯狂购物了一番。"
+   }
+  ],
+  "memory_tip": "联想：binge 像“拼命往嘴里塞”的 binge-eating。常见搭配：binge on sth（狂吃/狂看某物）、binge-watch（刷剧）、go on a binge（大肆放纵一番）、binge drinking（酗酒）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "nag",
+  "seq": 240,
+  "word": "nag",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/næɡ/",
+  "phonetic_us": "/næɡ/",
+  "meaning_zh": "唠叨；不断催促；纠缠；隐隐作痛",
+  "meaning_en": "to keep complaining or asking someone to do something; a persistent worry or pain",
+  "examples": [
+   {
+    "en": "My mum keeps nagging me to clean my room.",
+    "zh": "我妈妈总唠叨让我打扫房间。"
+   },
+   {
+    "en": "Please stop nagging — I'll submit the form today.",
+    "zh": "别再催了，我今天就提交表格。"
+   },
+   {
+    "en": "A nagging doubt kept her awake all night.",
+    "zh": "一个挥之不去的疑虑让她整夜未眠。"
+   }
+  ],
+  "memory_tip": "联想：nag 短促有力，像不停“叮、叮、叮”地催促。常见搭配：nag sb to do sth / nag sb about sth（唠叨某人做某事）、a nagging pain/doubt（持续的疼痛/疑虑）、stop nagging（别唠叨了）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "recap",
+  "seq": 241,
+  "word": "recap",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/ˈriːkæp/",
+  "phonetic_us": "/ˈriːkæp/",
+  "meaning_zh": "概括；总结；重述要点；回顾",
+  "meaning_en": "to repeat the main points of something briefly",
+  "examples": [
+   {
+    "en": "Let me quickly recap what we discussed in the meeting.",
+    "zh": "让我快速总结一下我们在会议上讨论的内容。"
+   },
+   {
+    "en": "At the start of the class, the teacher recapped last week's lesson.",
+    "zh": "上课开始时，老师回顾了上周的课程。"
+   },
+   {
+    "en": "Here's a quick recap of today's news.",
+    "zh": "下面是今天新闻的简要回顾。"
+   }
+  ],
+  "memory_tip": "词根：re-（再）+ cap（抓住，源自拉丁语 capere）——“再次抓住要点”，即总结。常见搭配：recap sth（总结某事）、a quick recap（快速回顾）、to recap（总之）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "rationale",
+  "seq": 242,
+  "word": "rationale",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˌræʃəˈnɑːl/",
+  "phonetic_us": "/ˌræʃəˈnæl/",
+  "meaning_zh": "理由；基本原理；理论依据；逻辑",
+  "meaning_en": "the reasons or logic behind a decision or belief",
+  "examples": [
+   {
+    "en": "Please explain the rationale behind this new policy.",
+    "zh": "请解释这项新政策背后的理由。"
+   },
+   {
+    "en": "The rationale for working from home is to improve work-life balance.",
+    "zh": "居家办公的理由是改善工作与生活的平衡。"
+   },
+   {
+    "en": "I don't understand the rationale of raising prices now.",
+    "zh": "我不明白现在涨价的逻辑。"
+   }
+  ],
+  "memory_tip": "词根：rational（理性的）+-e，联想 rational（合理的）+ rationale（合理的原因）。常见搭配：the rationale behind/for sth（某事背后的理由）、explain the rationale（解释理由）、based on this rationale（基于这一逻辑）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "snooze",
+  "seq": 243,
+  "word": "snooze",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/snuːz/",
+  "phonetic_us": "/snuːz/",
+  "meaning_zh": "打盹；小睡；打瞌睡；贪睡",
+  "meaning_en": "to sleep lightly for a short time, especially during the day",
+  "examples": [
+   {
+    "en": "He snoozed on the sofa for half an hour after lunch.",
+    "zh": "午饭后他在沙发上打了半小时盹。"
+   },
+   {
+    "en": "I hit the snooze button three times this morning.",
+    "zh": "今天早上我按了三次闹钟的贪睡键。"
+   },
+   {
+    "en": "Don't snooze in the meeting — the boss is watching.",
+    "zh": "开会时别打瞌睡，老板正看着呢。"
+   }
+  ],
+  "memory_tip": "联想：snooze 里的 oo 像闭着眼睛、发出“呼呼”的鼾声，z 更是睡觉的象声词。常见搭配：have/take a snooze（打个盹）、hit the snooze button（按贪睡键）、snooze off（打起盹来）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "cram",
+  "seq": 244,
+  "word": "cram",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/kræm/",
+  "phonetic_us": "/kræm/",
+  "meaning_zh": "塞满；挤满；临时抱佛脚；突击学习",
+  "meaning_en": "to fill something tightly; to study intensively in a short time",
+  "examples": [
+   {
+    "en": "He crammed all his clothes into one small suitcase before the trip.",
+    "zh": "他出发前把所有衣服都塞进了一个小行李箱。"
+   },
+   {
+    "en": "I have to cram for the final exam tonight.",
+    "zh": "今晚我得为期末考试临时抱佛脚。"
+   },
+   {
+    "en": "The meeting room was crammed with new employees.",
+    "zh": "会议室里挤满了新员工。"
+   }
+  ],
+  "memory_tip": "联想：cram 像把东西硬塞进箱子，塞得满满当当；也可联想 jam（果酱/塞满）。常见搭配：cram for an exam 临时抱佛脚；cram into 塞进；cram with 塞满。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "overhear",
+  "seq": 245,
+  "word": "overhear",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˌəʊvəˈhɪə(r)/",
+  "phonetic_us": "/ˌoʊvərˈhɪr/",
+  "meaning_zh": "无意中听到；偷听到",
+  "meaning_en": "to hear something accidentally without intending to",
+  "examples": [
+   {
+    "en": "I overheard two colleagues talking about the new project in the elevator.",
+    "zh": "我在电梯里无意中听到两位同事在谈论新项目。"
+   },
+   {
+    "en": "She didn't mean to overhear their private conversation.",
+    "zh": "她并不是有意偷听他们的私人谈话。"
+   },
+   {
+    "en": "He overheard his name mentioned at the next table.",
+    "zh": "他听到邻桌有人提到了他的名字。"
+   }
+  ],
+  "memory_tip": "拆解：over-（在……之上/越过）+ hear（听）= 在旁边越过界限听到，即无意中听到。常见搭配：overhear a conversation 无意中听到谈话；overhear sb. doing sth. 听到某人在做某事。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "concede",
+  "seq": 246,
+  "word": "concede",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/kənˈsiːd/",
+  "phonetic_us": "/kənˈsiːd/",
+  "meaning_zh": "承认；让步；认输",
+  "meaning_en": "to admit something is true; to give in",
+  "examples": [
+   {
+    "en": "The manager finally conceded that the plan needed more time.",
+    "zh": "经理最终承认这个计划需要更多时间。"
+   },
+   {
+    "en": "After a long debate, she conceded defeat and accepted the result.",
+    "zh": "经过长时间的争论，她认输并接受了结果。"
+   },
+   {
+    "en": "The company conceded a pay rise to end the strike.",
+    "zh": "公司做出让步，加薪以结束罢工。"
+   }
+  ],
+  "memory_tip": "拆解：con-（共同）+ cede（走、让）= 一起让开、让步；cede 也是 proceed、exceed 的词根。常见搭配：concede that 承认……；concede defeat 认输；concede sth. to sb. 向某人让步。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "elaborate",
+  "seq": 247,
+  "word": "elaborate",
+  "part_of_speech": "v. / adj.",
+  "phonetic_uk": "/ɪˈlæbəreɪt/",
+  "phonetic_us": "/ɪˈlæbəreɪt/",
+  "meaning_zh": "详细阐述；精心制作的；复杂的",
+  "meaning_en": "to explain in detail; detailed and carefully planned",
+  "examples": [
+   {
+    "en": "Could you elaborate on your proposal in tomorrow's meeting?",
+    "zh": "你能在明天的会议上详细阐述一下你的方案吗？"
+   },
+   {
+    "en": "She gave an elaborate explanation of the new policy.",
+    "zh": "她对新政策做了详细的解释。"
+   },
+   {
+    "en": "The report needs a more elaborate design to impress the clients.",
+    "zh": "这份报告需要更精心的设计来打动客户。"
+   }
+  ],
+  "memory_tip": "拆解：e-（出）+ labor（劳动）= 经过劳动加工出来的东西要详细展开说明。注意动词读 /ɪˈlæbəreɪt/，形容词读 /ɪˈlæbərət/。常见搭配：elaborate on 详细阐述；elaborate plan 精心的计划。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "outweigh",
+  "seq": 248,
+  "word": "outweigh",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˌaʊtˈweɪ/",
+  "phonetic_us": "/ˌaʊtˈweɪ/",
+  "meaning_zh": "比……更重要；超过；胜过",
+  "meaning_en": "to be more important or valuable than something else",
+  "examples": [
+   {
+    "en": "The benefits of studying abroad far outweigh the costs.",
+    "zh": "出国留学的益处远远超过其成本。"
+   },
+   {
+    "en": "For most parents, safety outweighs convenience when choosing a school.",
+    "zh": "对大多数家长来说，选学校时安全比方便更重要。"
+   },
+   {
+    "en": "The advantages of working from home outweigh the disadvantages.",
+    "zh": "在家工作的优点胜过缺点。"
+   }
+  ],
+  "memory_tip": "拆解：out-（超出）+ weigh（称重量）= 在秤上压过对方，即更重要、胜过。常见搭配：outweigh the costs 超过成本；far outweigh 远远超过；the benefits outweigh the risks 利大于弊。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "consolidate",
+  "seq": 249,
+  "word": "consolidate",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/kənˈsɒlɪdeɪt/",
+  "phonetic_us": "/kənˈsɑːlɪdeɪt/",
+  "meaning_zh": "巩固；加强；合并；统一",
+  "meaning_en": "to make something stronger or more solid; to combine into one",
+  "examples": [
+   {
+    "en": "We need to consolidate our position in the market this year.",
+    "zh": "今年我们需要巩固在市场上的地位。"
+   },
+   {
+    "en": "The company consolidated its three offices into one headquarters.",
+    "zh": "公司把三个办公室合并成了一个总部。"
+   },
+   {
+    "en": "She spent the weekend consolidating what she had learned.",
+    "zh": "她花了整个周末巩固所学的内容。"
+   }
+  ],
+  "memory_tip": "拆解：con-（共同）+ solid（坚固的）+ -ate（使……）= 合起来变得坚固，即巩固或合并。常见搭配：consolidate one's position 巩固地位；consolidate power 巩固权力；consolidate into 合并为。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "fuss",
+  "seq": 250,
+  "word": "fuss",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/fʌs/",
+  "phonetic_us": "/fʌs/",
+  "meaning_zh": "大惊小怪；小题大做；忙乱；骚动",
+  "meaning_en": "unnecessary excitement or worry about something unimportant",
+  "examples": [
+   {
+    "en": "Don't make such a fuss about a small mistake.",
+    "zh": "别为一个小错误大惊小怪。"
+   },
+   {
+    "en": "My grandmother always fusses over what we eat.",
+    "zh": "我奶奶总是为我们吃什么操心个不停。"
+   },
+   {
+    "en": "There was a lot of fuss when the new phone was released.",
+    "zh": "新手机发布时引起了不小的轰动。"
+   }
+  ],
+  "memory_tip": "联想：fuss 发音短促，像为小事不停唠叨、忙乱的样子。常见搭配：make a fuss 大惊小怪；fuss over 为……操心；kick up a fuss 大吵大闹；without any fuss 毫不费事地。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "damp",
+  "seq": 251,
+  "word": "damp",
+  "part_of_speech": "adj. / v. / n.",
+  "phonetic_uk": "/dæmp/",
+  "phonetic_us": "/dæmp/",
+  "meaning_zh": "潮湿的；使潮湿；湿气",
+  "meaning_en": "slightly wet; to make something slightly wet",
+  "examples": [
+   {
+    "en": "The walls in the basement feel damp after the rain.",
+    "zh": "下雨后地下室的墙摸起来潮潮的。"
+   },
+   {
+    "en": "She wiped the table with a damp cloth.",
+    "zh": "她用一块湿布擦了桌子。"
+   },
+   {
+    "en": "Don't leave your shoes outside in this damp weather.",
+    "zh": "别在这种潮湿的天气把鞋子放在外面。"
+   }
+  ],
+  "memory_tip": "联想：damp 中的 mp 像水滴落下的声音，记住“潮湿”；派生词 dampen 也有“使潮湿；浇灭（热情）”之意。常见搭配：damp weather 潮湿的天气；damp cloth 湿布；dampen one's enthusiasm 浇灭热情。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "contingency",
+  "seq": 252,
+  "word": "contingency",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/kənˈtɪndʒənsi/",
+  "phonetic_us": "/kənˈtɪndʒənsi/",
+  "meaning_zh": "偶然事件；意外情况；应急",
+  "meaning_en": "a possible future event that cannot be predicted with certainty",
+  "examples": [
+   {
+    "en": "We should prepare a contingency plan in case the event is cancelled.",
+    "zh": "我们应该准备一个应急预案，以防活动取消。"
+   },
+   {
+    "en": "The company set aside extra money for contingencies.",
+    "zh": "公司预留了额外资金以应对突发情况。"
+   },
+   {
+    "en": "Always have a contingency for bad weather when planning an outdoor trip.",
+    "zh": "计划户外旅行时，一定要为恶劣天气准备备用方案。"
+   }
+  ],
+  "memory_tip": "拆解：conting-（接触、发生）+ -ency（名词后缀）= 可能碰上发生的事，即意外情况。常见搭配：contingency plan 应急计划；contingency fund 应急资金；in case of contingency 以防万一。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "facilitate",
+  "seq": 253,
+  "word": "facilitate",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/fəˈsɪlɪteɪt/",
+  "phonetic_us": "/fəˈsɪlɪteɪt/",
+  "meaning_zh": "促进；使便利；协助",
+  "meaning_en": "to make a process or action easier",
+  "examples": [
+   {
+    "en": "The new software will facilitate communication between teams.",
+    "zh": "新软件将促进团队之间的沟通。"
+   },
+   {
+    "en": "Good preparation can facilitate the whole process.",
+    "zh": "充分的准备能使整个过程更加顺利。"
+   },
+   {
+    "en": "The teacher used group activities to facilitate learning.",
+    "zh": "老师通过小组活动来促进学习。"
+   }
+  ],
+  "memory_tip": "拆解：facil-（容易的，见 facile 容易的、facility 设施）+ -itate（使……）= 使变得容易，即促进、便利。常见搭配：facilitate communication 促进沟通；facilitate learning 促进学习；facilitate trade 促进贸易。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "browse",
+  "seq": 254,
+  "word": "browse",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/braʊz/",
+  "phonetic_us": "/braʊz/",
+  "meaning_zh": "浏览；随意翻看；吃草",
+  "meaning_en": "to look through books, websites or shops casually without a clear purpose",
+  "examples": [
+   {
+    "en": "I like to browse the bookstore on weekends even if I don't buy anything.",
+    "zh": "周末我喜欢在书店里随意逛逛，即使什么都不买。"
+   },
+   {
+    "en": "She spent an hour browsing travel websites before booking her flight.",
+    "zh": "预订机票前，她花了一个小时浏览旅游网站。"
+   },
+   {
+    "en": "Please feel free to browse our new products while you wait.",
+    "zh": "等待期间，请随意浏览我们的新产品。"
+   }
+  ],
+  "memory_tip": "browse 联想：像在草原上悠闲吃草一样慢慢翻看。常见搭配：browse the internet / a website（浏览网页）；browse through a magazine（翻阅杂志）；browse in a shop（逛商店）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "clumsy",
+  "seq": 255,
+  "word": "clumsy",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/ˈklʌmzi/",
+  "phonetic_us": "/ˈklʌmzi/",
+  "meaning_zh": "笨拙的；不灵巧的；尴尬的；不得体的",
+  "meaning_en": "awkward in movement, or saying things in an embarrassing way",
+  "examples": [
+   {
+    "en": "He felt clumsy when he knocked over his coffee during the meeting.",
+    "zh": "开会时他打翻了咖啡，觉得自己很笨拙。"
+   },
+   {
+    "en": "I'm a bit clumsy with chopsticks, but I'm getting better.",
+    "zh": "我用筷子有点笨拙，不过正在进步。"
+   },
+   {
+    "en": "It was a clumsy attempt to apologize, but she meant well.",
+    "zh": "那是一次笨拙的道歉尝试，但她是出于好意。"
+   }
+  ],
+  "memory_tip": "clumsy 拆解：clum（笨拙，拟声词，像笨手笨脚的碰撞声）+ -sy（形容词后缀）。联想：clumsy hands（笨手）。常见搭配：clumsy fingers / hands（笨拙的手）；a clumsy mistake（愚蠢的错误）；clumsy wording（措辞不当）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "sprain",
+  "seq": 256,
+  "word": "sprain",
+  "part_of_speech": "v. / n.",
+  "phonetic_uk": "/spreɪn/",
+  "phonetic_us": "/spreɪn/",
+  "meaning_zh": "扭伤（关节或肌肉）",
+  "meaning_en": "to injure a joint by twisting it suddenly",
+  "examples": [
+   {
+    "en": "She sprained her ankle while running down the stairs.",
+    "zh": "她跑下楼梯时扭伤了脚踝。"
+   },
+   {
+    "en": "He had to rest for two weeks after spraining his wrist playing basketball.",
+    "zh": "打篮球扭伤手腕后，他不得不休息两周。"
+   },
+   {
+    "en": "Be careful not to sprain your knee when you exercise.",
+    "zh": "锻炼时小心不要扭伤膝盖。"
+   }
+  ],
+  "memory_tip": "sprain 形近词区分：strain（拉伤肌肉）vs sprain（扭伤关节，多为脚踝、手腕）。联想：sprain 中的 spr 像突然一扭。常见搭配：sprain one's ankle / wrist（扭伤脚踝/手腕）；a bad sprain（严重扭伤）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "weary",
+  "seq": 257,
+  "word": "weary",
+  "part_of_speech": "adj. / v.",
+  "phonetic_uk": "/ˈwɪəri/",
+  "phonetic_us": "/ˈwɪri/",
+  "meaning_zh": "疲倦的；厌倦的；使疲倦",
+  "meaning_en": "very tired, or bored and impatient with something",
+  "examples": [
+   {
+    "en": "After a long day at work, he felt weary and just wanted to sleep.",
+    "zh": "漫长的工作日结束后，他感到疲惫不堪，只想睡觉。"
+   },
+   {
+    "en": "Investors are weary of the market's ups and downs.",
+    "zh": "投资者对市场的起伏感到厌倦。"
+   },
+   {
+    "en": "The weary travelers finally arrived at the hotel late at night.",
+    "zh": "疲惫的旅客们终于在深夜抵达了酒店。"
+   }
+  ],
+  "memory_tip": "weary 词根 wear（磨损）联想：像被磨得疲惫不堪。注意与 wary（警惕的）拼写区分。常见搭配：weary of sth（厌倦某事）；weary eyes / legs（疲惫的眼睛/双腿）；grow weary（变得疲倦）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "turbulence",
+  "seq": 258,
+  "word": "turbulence",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈtɜːbjələns/",
+  "phonetic_us": "/ˈtɜːrbjələns/",
+  "meaning_zh": "湍流；气流颠簸；动荡；混乱",
+  "meaning_en": "violent, uneven movement of air; a period of great instability",
+  "examples": [
+   {
+    "en": "The plane shook a little because of turbulence, but it landed safely.",
+    "zh": "飞机因气流颠簸轻微摇晃，但安全着陆了。"
+   },
+   {
+    "en": "The company went through a period of turbulence after the management change.",
+    "zh": "管理层变动后，公司经历了一段动荡时期。"
+   },
+   {
+    "en": "Please fasten your seat belt in case of turbulence.",
+    "zh": "如遇气流颠簸，请系好安全带。"
+   }
+  ],
+  "memory_tip": "turbulence 词根 turb-（搅动、混乱，如 disturb、turbid 浑浊的）+ -ulence（名词后缀，表示状态）。联想：水被搅动后变得浑浊动荡。常见搭配：air turbulence（空中湍流）；political / economic turbulence（政治/经济动荡）；in turbulence（处于动荡中）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "gossip",
+  "seq": 259,
+  "word": "gossip",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/ˈɡɒsɪp/",
+  "phonetic_us": "/ˈɡɑːsɪp/",
+  "meaning_zh": "闲话；流言蜚语；闲聊；说闲话",
+  "meaning_en": "informal talk about other people's private lives, often untrue or unkind",
+  "examples": [
+   {
+    "en": "Don't believe office gossip until you hear the facts.",
+    "zh": "在听到事实之前，不要轻信办公室里的流言。"
+   },
+   {
+    "en": "She loves gossiping with her neighbors over coffee.",
+    "zh": "她喜欢和邻居一边喝咖啡一边闲聊。"
+   },
+   {
+    "en": "The magazine is full of celebrity gossip.",
+    "zh": "这本杂志满是名人八卦。"
+   }
+  ],
+  "memory_tip": "gossip 由 god（神）+ sib（亲属）演变而来，原指教母、亲近的人，后指亲近人之间的闲聊。联想：goss-ip，像在说悄悄话。常见搭配：office gossip（办公室闲话）；gossip about sb（议论某人）；spread gossip（散布流言）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "deadlock",
+  "seq": 260,
+  "word": "deadlock",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/ˈdedlɒk/",
+  "phonetic_us": "/ˈdedlɑːk/",
+  "meaning_zh": "僵局；死锁；使陷入僵局",
+  "meaning_en": "a situation in which no progress can be made because both sides disagree",
+  "examples": [
+   {
+    "en": "The talks ended in deadlock after neither side would compromise.",
+    "zh": "双方都不愿让步，谈判陷入了僵局。"
+   },
+   {
+    "en": "We need to find a way to break the deadlock in the negotiations.",
+    "zh": "我们需要找到打破谈判僵局的方法。"
+   },
+   {
+    "en": "The two teams were deadlocked at 2-2 at the end of the match.",
+    "zh": "比赛结束时，两队以2比2陷入僵局。"
+   }
+  ],
+  "memory_tip": "deadlock 拆解：dead（死的、无法动弹）+ lock（锁）——像被死死锁住，动弹不得。联想：dead end（死胡同）。常见搭配：break / end a deadlock（打破僵局）；reach a deadlock（陷入僵局）；in deadlock（处于僵局）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "breakdown",
+  "seq": 261,
+  "word": "breakdown",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈbreɪkdaʊn/",
+  "phonetic_us": "/ˈbreɪkdaʊn/",
+  "meaning_zh": "故障；崩溃；分解；详细分类",
+  "meaning_en": "a failure of a machine or system, or a detailed analysis of something",
+  "examples": [
+   {
+    "en": "The car had a breakdown on the highway, so we called for help.",
+    "zh": "汽车在高速公路上出了故障，于是我们打电话求助。"
+   },
+   {
+    "en": "The report gives a breakdown of the company's spending this year.",
+    "zh": "这份报告给出了公司今年开支的详细分类。"
+   },
+   {
+    "en": "After months of stress, he suffered a nervous breakdown.",
+    "zh": "经过几个月的压力，他精神崩溃了。"
+   }
+  ],
+  "memory_tip": "breakdown 拆解：break（打破）+ down（向下）——机器“垮掉”或情绪“崩溃”。注意与 break down（动词短语）对应。常见搭配：a nervous breakdown（精神崩溃）；a breakdown in communication（沟通破裂）；a breakdown of costs / figures（费用/数字明细）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "diagnose",
+  "seq": 262,
+  "word": "diagnose",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈdaɪəɡnəʊz/",
+  "phonetic_us": "/ˈdaɪəɡnoʊs/",
+  "meaning_zh": "诊断；判断（问题的原因）",
+  "meaning_en": "to identify an illness or a problem by examining its signs",
+  "examples": [
+   {
+    "en": "The doctor diagnosed her with flu and told her to rest.",
+    "zh": "医生诊断她患了流感，让她好好休息。"
+   },
+   {
+    "en": "It took engineers a while to diagnose the cause of the system failure.",
+    "zh": "工程师花了一段时间才找出系统故障的原因。"
+   },
+   {
+    "en": "Early diagnosis can make a big difference in treating the disease.",
+    "zh": "早期诊断对治疗这种疾病有很大帮助。"
+   }
+  ],
+  "memory_tip": "diagnose 拆解：dia-（穿过、通过）+ -gnose（知道，词根 gno- = know，如 know、knowledge）——通过检查“知道”病因。常见搭配：diagnose sb with sth（诊断某人患有某病）；diagnose a problem / fault（找出问题/故障原因）；be diagnosed with cancer（被诊断出癌症）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "aggravate",
+  "seq": 263,
+  "word": "aggravate",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈæɡrəveɪt/",
+  "phonetic_us": "/ˈæɡrəveɪt/",
+  "meaning_zh": "加重；恶化；激怒",
+  "meaning_en": "to make a bad situation worse, or to annoy someone",
+  "examples": [
+   {
+    "en": "Smoking will only aggravate your cough.",
+    "zh": "吸烟只会加重你的咳嗽。"
+   },
+   {
+    "en": "The delay aggravated the passengers, who had already waited for hours.",
+    "zh": "延误激怒了已经等了好几个小时的乘客。"
+   },
+   {
+    "en": "Please don't aggravate the situation by arguing in front of the client.",
+    "zh": "请不要在客户面前争吵，让情况变得更糟。"
+   }
+  ],
+  "memory_tip": "aggravate 拆解：ag-（向、加强）+ grav-（重，如 gravity 重力、grave 严重的）+ -ate（动词后缀）——让事情“更重、更严重”。注意：正式含义是“加重”，口语可表示“激怒”。常见搭配：aggravate a problem / situation（使问题/局势恶化）；aggravate an injury（加重伤势）；be aggravated by sth（被某事激怒）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "scrutiny",
+  "seq": 264,
+  "word": "scrutiny",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈskruːtɪni/",
+  "phonetic_us": "/ˈskruːtəni/",
+  "meaning_zh": "仔细检查；细致审查；监视",
+  "meaning_en": "careful and thorough examination of something",
+  "examples": [
+   {
+    "en": "The company's accounts came under close scrutiny after the audit.",
+    "zh": "审计之后，公司的账目受到了严格审查。"
+   },
+   {
+    "en": "Her proposal survived the scrutiny of the whole team.",
+    "zh": "她的方案经受住了整个团队的细致审查。"
+   },
+   {
+    "en": "Public figures often live their lives under constant scrutiny.",
+    "zh": "公众人物常常生活在持续的关注和审视之下。"
+   }
+  ],
+  "memory_tip": "词根 scrut- 意为“检查、审视”，如 scrutinize（仔细检查）；scrutiny 是 scrutinize 的名词形式。常见搭配：under scrutiny（受到审查）、close scrutiny（密切审查）、come under scrutiny（受到审查）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "surcharge",
+  "seq": 265,
+  "word": "surcharge",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/ˈsɜːtʃɑːdʒ/",
+  "phonetic_us": "/ˈsɜːrtʃɑːrdʒ/",
+  "meaning_zh": "附加费；额外收费；加收费用",
+  "meaning_en": "an extra amount of money charged in addition to the usual price",
+  "examples": [
+   {
+    "en": "The airline charges a surcharge for extra luggage.",
+    "zh": "航空公司对超重行李收取附加费。"
+   },
+   {
+    "en": "Please note that a 10% surcharge applies on public holidays.",
+    "zh": "请注意，公共假日将加收 10% 的附加费。"
+   },
+   {
+    "en": "The hotel imposed a surcharge for late check-out.",
+    "zh": "酒店对延迟退房加收了费用。"
+   }
+  ],
+  "memory_tip": "sur- 意为“在……之上，额外”，charge 意为“收费”，合起来就是“额外收费”。常见搭配：impose a surcharge（加收附加费）、fuel surcharge（燃油附加费）、surcharge for sth.（……的附加费）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "contagious",
+  "seq": 266,
+  "word": "contagious",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/kənˈteɪdʒəs/",
+  "phonetic_us": "/kənˈteɪdʒəs/",
+  "meaning_zh": "传染性的；有感染力的",
+  "meaning_en": "(of a disease) able to spread from one person to another; (of feelings) easily passed on to others",
+  "examples": [
+   {
+    "en": "Flu is highly contagious, so stay home if you feel sick.",
+    "zh": "流感传染性很强，感觉不舒服就待在家里。"
+   },
+   {
+    "en": "Her laughter was contagious and soon everyone was smiling.",
+    "zh": "她的笑声很有感染力，很快大家都笑了。"
+   },
+   {
+    "en": "A positive attitude can be just as contagious as a negative one.",
+    "zh": "积极的态度和消极的态度一样具有感染力。"
+   }
+  ],
+  "memory_tip": "con- 意为“共同”，词根 tang/tact 意为“触摸、接触”，-ious 为形容词后缀；疾病通过接触传播。联想：contact（接触）→ contagious（传染的）。常见搭配：highly contagious（高度传染的）、contagious disease（传染病）、contagious laughter（有感染力的笑声）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "indulge",
+  "seq": 267,
+  "word": "indulge",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ɪnˈdʌldʒ/",
+  "phonetic_us": "/ɪnˈdʌldʒ/",
+  "meaning_zh": "沉溺；放纵；满足（欲望）；纵容",
+  "meaning_en": "to allow yourself or someone else to enjoy something pleasant, often too much",
+  "examples": [
+   {
+    "en": "After a long week, I like to indulge in a hot bath and a good book.",
+    "zh": "忙碌一周后，我喜欢泡个热水澡、读本好书来犒劳自己。"
+   },
+   {
+    "en": "Don't indulge your children too much; they need limits.",
+    "zh": "不要太纵容孩子，他们需要有界限。"
+   },
+   {
+    "en": "He indulged in his love of travel and visited five countries last year.",
+    "zh": "他沉溺于对旅行的热爱，去年去了五个国家。"
+   }
+  ],
+  "memory_tip": "in- 意为“进入”，词根与 dulcis（甜）相关，联想“沉浸在甜蜜享受中”。常见搭配：indulge in sth.（沉溺于……）、indulge oneself（放纵自己）、indulge sb.（纵容某人）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "mitigate",
+  "seq": 268,
+  "word": "mitigate",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈmɪtɪɡeɪt/",
+  "phonetic_us": "/ˈmɪtəɡeɪt/",
+  "meaning_zh": "减轻；缓和；缓解；使温和",
+  "meaning_en": "to make something less harmful, serious, or painful",
+  "examples": [
+   {
+    "en": "Planting more trees can help mitigate the effects of air pollution.",
+    "zh": "种植更多树木有助于减轻空气污染的影响。"
+   },
+   {
+    "en": "The company took steps to mitigate the risks of the new project.",
+    "zh": "公司采取措施来降低新项目的风险。"
+   },
+   {
+    "en": "Working from home mitigated the stress of the long commute.",
+    "zh": "在家办公缓解了长时间通勤带来的压力。"
+   }
+  ],
+  "memory_tip": "词根 mit- 与“温和、柔软”相关（如 mild），-igate 为动词后缀；联想：让严厉变得“温和”就是减轻。常见搭配：mitigate risks（降低风险）、mitigate the effects（减轻影响）、mitigate damage（减少损害）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "eligible",
+  "seq": 269,
+  "word": "eligible",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/ˈelɪdʒəbl/",
+  "phonetic_us": "/ˈelɪdʒəbl/",
+  "meaning_zh": "合格的；有资格的；符合条件的",
+  "meaning_en": "having the right or qualification to do or receive something",
+  "examples": [
+   {
+    "en": "Only full-time employees are eligible for the bonus.",
+    "zh": "只有全职员工才有资格获得奖金。"
+   },
+   {
+    "en": "You may be eligible for a discount if you book early.",
+    "zh": "如果提前预订，你可能有资格享受折扣。"
+   },
+   {
+    "en": "Students with good grades are eligible to apply for the scholarship.",
+    "zh": "成绩优秀的学生有资格申请奖学金。"
+   }
+  ],
+  "memory_tip": "e- 意为“出”，lig- 意为“选择、挑选”，-ible 意为“能够的”；被挑选出来的人就是有资格的。联想：与 elect（选举）同根。常见搭配：be eligible for sth.（有资格获得……）、be eligible to do sth.（有资格做某事）、eligible candidate（合格候选人）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "mediate",
+  "seq": 270,
+  "word": "mediate",
+  "part_of_speech": "v.",
+  "phonetic_uk": "/ˈmiːdieɪt/",
+  "phonetic_us": "/ˈmiːdieɪt/",
+  "meaning_zh": "调解；斡旋；调停；居中",
+  "meaning_en": "to help two people or groups in disagreement reach an agreement",
+  "examples": [
+   {
+    "en": "A manager was asked to mediate the dispute between the two teams.",
+    "zh": "一位经理被请来调解两个团队之间的纠纷。"
+   },
+   {
+    "en": "The union mediated between workers and management.",
+    "zh": "工会居间调解工人和管理层之间的矛盾。"
+   },
+   {
+    "en": "She mediated a compromise that satisfied both sides.",
+    "zh": "她促成了一个双方都满意的折中方案。"
+   }
+  ],
+  "memory_tip": "词根 medi- 意为“中间”，-ate 为动词后缀；站在中间调解。联想：medium（中间的）、middle 与之同源。常见搭配：mediate a dispute / conflict（调解纠纷/冲突）、mediate between A and B（在 A 和 B 之间调解）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "protocol",
+  "seq": 271,
+  "word": "protocol",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈprəʊtəkɒl/",
+  "phonetic_us": "/ˈproʊtəkɔːl/",
+  "meaning_zh": "协议；礼仪；规程；外交礼节",
+  "meaning_en": "a set of official rules for behaviour, or a formal agreement between countries or groups",
+  "examples": [
+   {
+    "en": "Please follow the safety protocol when you enter the lab.",
+    "zh": "进入实验室时请遵守安全规程。"
+   },
+   {
+    "en": "The two countries signed a new trade protocol.",
+    "zh": "两国签署了一项新的贸易协议。"
+   },
+   {
+    "en": "It is protocol to stand when the judge enters the courtroom.",
+    "zh": "法官进入法庭时起立是礼仪规定。"
+   }
+  ],
+  "memory_tip": "proto- 意为“第一、原始”，原指贴在卷首的官方文件，联想为官方的“第一份”规则文件。常见搭配：follow protocol（遵守规程）、safety protocol（安全规程）、sign a protocol（签署协议）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "referral",
+  "seq": 272,
+  "word": "referral",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/rɪˈfɜːrəl/",
+  "phonetic_us": "/rɪˈfɜːrəl/",
+  "meaning_zh": "推荐；介绍；转诊；移交",
+  "meaning_en": "the act of sending someone to another person or service for help, treatment, or a job",
+  "examples": [
+   {
+    "en": "My doctor gave me a referral to a specialist.",
+    "zh": "我的医生把我转诊给了一位专科医生。"
+   },
+   {
+    "en": "Thanks to a referral from a colleague, I got an interview.",
+    "zh": "多亏同事的推荐，我获得了一次面试机会。"
+   },
+   {
+    "en": "We offer a bonus for employee referrals.",
+    "zh": "我们为员工推荐提供奖金。"
+   }
+  ],
+  "memory_tip": "re- 意为“回、再次”，fer- 意为“携带、带来”，-al 为名词后缀；把人“转交给”另一方就是推荐/转诊。联想：refer（推荐、转交）+ -al = referral。常见搭配：referral bonus（推荐奖金）、employee referral（员工推荐）、get a referral（获得转诊/推荐）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "breach",
+  "seq": 273,
+  "word": "breach",
+  "part_of_speech": "n. / v.",
+  "phonetic_uk": "/briːtʃ/",
+  "phonetic_us": "/briːtʃ/",
+  "meaning_zh": "违反；破坏；缺口；裂口",
+  "meaning_en": "an act of breaking a law, agreement, or rule; a gap in a wall or defence",
+  "examples": [
+   {
+    "en": "The company was fined for a breach of contract.",
+    "zh": "公司因违反合同被罚款。"
+   },
+   {
+    "en": "A data breach exposed the personal information of millions of users.",
+    "zh": "一起数据泄露事件暴露了数百万用户的个人信息。"
+   },
+   {
+    "en": "The flood created a breach in the riverbank.",
+    "zh": "洪水在河岸上冲出了一道缺口。"
+   }
+  ],
+  "memory_tip": "与 break（打破）相关，breach 像 break 造成的“缺口”；联想：打破约定就是 breach of contract，打破防线就是 breach。常见搭配：breach of contract（违反合同）、data breach（数据泄露）、breach of trust（背信）。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "liability",
+  "seq": 274,
+  "word": "liability",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˌlaɪəˈbɪləti/",
+  "phonetic_us": "/ˌlaɪəˈbɪlət̬i/",
+  "meaning_zh": "责任；义务；债务；不利因素；累赘",
+  "meaning_en": "Legal responsibility for something; a debt or disadvantage.",
+  "examples": [
+   {
+    "en": "The company admitted liability for the accident and paid compensation to the victims.",
+    "zh": "公司承认对这起事故负有责任，并向受害者支付了赔偿。"
+   },
+   {
+    "en": "His careless attitude has become a liability to the whole project.",
+    "zh": "他粗心大意的态度已经成了整个项目的累赘。"
+   },
+   {
+    "en": "We need to check our total liabilities before applying for a bank loan.",
+    "zh": "在申请银行贷款之前，我们需要核查公司的总负债。"
+   }
+  ],
+  "memory_tip": "词根拆解：liable（有责任的，易于……的）+ -ity（名词后缀）→ 有责任的状态 → 责任、债务。常见搭配：limited liability 有限责任；liability insurance 责任保险；be a liability to sb/sth 对某人/某事是个累赘。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "increment",
+  "seq": 275,
+  "word": "increment",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/ˈɪŋkrəmənt/",
+  "phonetic_us": "/ˈɪŋkrəmənt/",
+  "meaning_zh": "增加；增量；增长额",
+  "meaning_en": "A small increase in amount, value, or size.",
+  "examples": [
+   {
+    "en": "She received a small salary increment after her annual performance review.",
+    "zh": "在年度绩效考核后，她的工资有了一小幅增长。"
+   },
+   {
+    "en": "The temperature rose in small increments throughout the afternoon.",
+    "zh": "整个下午气温一点一点地升高。"
+   },
+   {
+    "en": "Our company raises the price by increments of 5% each year.",
+    "zh": "我们公司每年以 5% 的幅度逐步提价。"
+   }
+  ],
+  "memory_tip": "词根拆解：in-（向内、增加）+ cre-（生长，源自拉丁语 crescere）+ -ment（名词后缀）→ 增长起来的部分 → 增量。常见搭配：salary increment 加薪；incremental increase 逐步增加；by increments 逐渐地。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "aisle",
+  "seq": 276,
+  "word": "aisle",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/aɪl/",
+  "phonetic_us": "/aɪl/",
+  "meaning_zh": "过道；走道；通道",
+  "meaning_en": "A passage between rows of seats or shelves.",
+  "examples": [
+   {
+    "en": "I prefer an aisle seat on long flights so I can stretch my legs.",
+    "zh": "长途飞行时我更喜欢靠过道的座位，这样可以伸伸腿。"
+   },
+   {
+    "en": "Please keep the aisle clear in case of an emergency.",
+    "zh": "请保持过道畅通，以防紧急情况。"
+   },
+   {
+    "en": "She pushed her cart slowly down the supermarket aisle, looking for coffee.",
+    "zh": "她推着购物车慢慢走过超市的过道，寻找咖啡。"
+   }
+  ],
+  "memory_tip": "发音联想：aisle 发音和 I'll / isle（小岛）相同，记住“走在过道上，我会说 I'll go down the aisle”。常见搭配：aisle seat 靠过道的座位；walk down the aisle 步入婚礼殿堂；supermarket aisle 超市货架通道。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "intake",
+  "seq": 277,
+  "word": "intake",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈɪnteɪk/",
+  "phonetic_us": "/ˈɪnteɪk/",
+  "meaning_zh": "摄入量；吸入；招收人数；进气口",
+  "meaning_en": "The amount of something taken in; the number of people admitted.",
+  "examples": [
+   {
+    "en": "Doctors recommend increasing your daily water intake in hot weather.",
+    "zh": "医生建议在炎热天气里增加每日饮水量。"
+   },
+   {
+    "en": "This year's student intake is the largest in the university's history.",
+    "zh": "今年的招生人数是该大学历史上最多的。"
+   },
+   {
+    "en": "Try to reduce your sugar intake if you want to stay healthy.",
+    "zh": "如果你想保持健康，尽量减少糖分的摄入。"
+   }
+  ],
+  "memory_tip": "词根拆解：in-（进入）+ take（拿取）→ 拿进来 → 摄入、招收。常见搭配：food intake 食物摄入量；water intake 饮水量；student intake 招生人数。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "transit",
+  "seq": 278,
+  "word": "transit",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/ˈtrænzɪt/",
+  "phonetic_us": "/ˈtrænzɪt/",
+  "meaning_zh": "运输；运送；中转；过境",
+  "meaning_en": "The process of moving people or goods from one place to another.",
+  "examples": [
+   {
+    "en": "The package is still in transit and should arrive by Friday.",
+    "zh": "包裹仍在运输途中，应该会在周五前送达。"
+   },
+   {
+    "en": "Many commuters rely on public transit to get to work every day.",
+    "zh": "许多上班族每天依靠公共交通去上班。"
+   },
+   {
+    "en": "We had a two-hour stopover in transit in Singapore.",
+    "zh": "我们在新加坡中转停留了两小时。"
+   }
+  ],
+  "memory_tip": "词根拆解：trans-（穿过）+ it（走，源自拉丁语 ire）→ 穿过、走过去 → 运输、中转。常见搭配：in transit 在运输途中；在中转；public transit 公共交通；transit visa 过境签证。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "benchmark",
+  "seq": 279,
+  "word": "benchmark",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/ˈbentʃmɑːk/",
+  "phonetic_us": "/ˈbentʃmɑːrk/",
+  "meaning_zh": "基准；标准；参照点",
+  "meaning_en": "A standard used to measure or compare quality or performance.",
+  "examples": [
+   {
+    "en": "This model has become the benchmark for all other smartphones in its price range.",
+    "zh": "这款手机已经成为同价位所有其他手机的标杆。"
+   },
+   {
+    "en": "We should benchmark our customer service against the industry leaders.",
+    "zh": "我们应该以行业领先者为基准来衡量我们的客户服务。"
+   },
+   {
+    "en": "The company set a new benchmark for sales this quarter.",
+    "zh": "公司本季度创下了新的销售基准。"
+   }
+  ],
+  "memory_tip": "词根拆解：bench（长凳、工作台）+ mark（标记）→ 在工作台上做的标记 → 用来衡量的基准。常见搭配：set a benchmark 树立标杆；benchmark against 以……为基准；industry benchmark 行业基准。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "turnaround",
+  "seq": 280,
+  "word": "turnaround",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈtɜːnəraʊnd/",
+  "phonetic_us": "/ˈtɜːrnəraʊnd/",
+  "meaning_zh": "好转；转机；扭转；周转时间；掉头",
+  "meaning_en": "A sudden improvement or change; the time taken to complete a task.",
+  "examples": [
+   {
+    "en": "After a difficult year, the company finally achieved a remarkable turnaround.",
+    "zh": "经历了艰难的一年后，公司终于实现了显著的好转。"
+   },
+   {
+    "en": "The restaurant offers a quick turnaround, so your food arrives in ten minutes.",
+    "zh": "这家餐厅出餐很快，十分钟内就能上菜。"
+   },
+   {
+    "en": "His encouragement helped me make a turnaround in my studies.",
+    "zh": "他的鼓励帮助我在学习上实现了逆转。"
+   }
+  ],
+  "memory_tip": "词根拆解：turn（转）+ around（周围）→ 转过来 → 扭转局面、好转。常见搭配：a turnaround in fortunes 运势逆转；quick turnaround 快速周转；turnaround time 周转时间。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "stamina",
+  "seq": 281,
+  "word": "stamina",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈstæmɪnə/",
+  "phonetic_us": "/ˈstæmɪnə/",
+  "meaning_zh": "耐力；体力；持久力",
+  "meaning_en": "The physical or mental strength to keep doing something for a long time.",
+  "examples": [
+   {
+    "en": "Running a marathon requires not only speed but also great stamina.",
+    "zh": "跑马拉松不仅需要速度，还需要很强的耐力。"
+   },
+   {
+    "en": "She built up her stamina by jogging every morning.",
+    "zh": "她通过每天早上慢跑来增强耐力。"
+   },
+   {
+    "en": "Long meetings test everyone's mental stamina.",
+    "zh": "长时间的会议考验着每个人的精神耐力。"
+   }
+  ],
+  "memory_tip": "词根联想：sta-（站立，源自拉丁语 stare）→ 能站得久、撑得久 → 耐力；可联想 stand（站立）。常见搭配：build up stamina 增强耐力；lack stamina 缺乏耐力；mental stamina 心理耐力。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "portion",
+  "seq": 282,
+  "word": "portion",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/ˈpɔːʃn/",
+  "phonetic_us": "/ˈpɔːrʃn/",
+  "meaning_zh": "一部分；一份；份额",
+  "meaning_en": "A part or share of something larger; a serving of food.",
+  "examples": [
+   {
+    "en": "A large portion of our budget goes to research and development.",
+    "zh": "我们预算的很大一部分都投入了研发。"
+   },
+   {
+    "en": "The portions at this restaurant are generous, so one dish is enough for two people.",
+    "zh": "这家餐厅的分量很足，一道菜够两个人吃。"
+   },
+   {
+    "en": "Please cut the cake into equal portions for the children.",
+    "zh": "请把蛋糕切成均等的几份分给孩子们。"
+   }
+  ],
+  "memory_tip": "词根联想：portion 与 part 同源，都源自拉丁语 portio（部分），记住“part 的一部分就是 portion”。常见搭配：a large portion of 大部分；a portion of food 一份食物；portion control 控制食量。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "strain",
+  "seq": 283,
+  "word": "strain",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/streɪn/",
+  "phonetic_us": "/streɪn/",
+  "meaning_zh": "压力；紧张；拉伤；负担；竭力",
+  "meaning_en": "Pressure or tension; to injure a muscle by overuse.",
+  "examples": [
+   {
+    "en": "The long hours at work have put a lot of strain on her health.",
+    "zh": "长时间工作给她的健康带来了很大压力。"
+   },
+   {
+    "en": "He strained his back while lifting a heavy box.",
+    "zh": "他在搬重箱子时拉伤了背。"
+   },
+   {
+    "en": "Try not to strain your eyes by staring at the screen for too long.",
+    "zh": "尽量不要长时间盯着屏幕，以免用眼过度。"
+   }
+  ],
+  "memory_tip": "发音联想：strain 与 string（绳子）发音相近，想象绳子绷得太紧 → 紧张、拉伤。常见搭配：under strain 处于压力之下；strain one's eyes 用眼过度；muscle strain 肌肉拉伤。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "margin",
+  "seq": 284,
+  "word": "margin",
+  "part_of_speech": "n.",
+  "phonetic_uk": "/ˈmɑːdʒɪn/",
+  "phonetic_us": "/ˈmɑːrdʒɪn/",
+  "meaning_zh": "边缘；页边空白；利润；差额；余地",
+  "meaning_en": "The edge or border of something; the amount by which something differs, especially profit",
+  "examples": [
+   {
+    "en": "Please leave a wide margin on the left side of the page.",
+    "zh": "请在页面左侧留出较宽的页边空白。"
+   },
+   {
+    "en": "The company's profit margin fell last quarter due to rising costs.",
+    "zh": "由于成本上升，公司上季度的利润率有所下降。"
+   },
+   {
+    "en": "We won the election by a narrow margin of just 200 votes.",
+    "zh": "我们仅以 200 票的微弱优势赢得了选举。"
+   }
+  ],
+  "memory_tip": "词根 marg- 意为“边缘、边界”，如 marginal（边缘的）；联想：页边空白就是纸的“边缘”。常见搭配：profit margin 利润率；by a narrow/wide margin 以微弱/大幅优势；leave a margin 留出余地。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "upgrade",
+  "seq": 285,
+  "word": "upgrade",
+  "part_of_speech": "v./n.",
+  "phonetic_uk": "/ʌpˈɡreɪd/",
+  "phonetic_us": "/ʌpˈɡreɪd/",
+  "meaning_zh": "升级；提升；提高；升级版",
+  "meaning_en": "To improve something to a better or newer version; an improvement",
+  "examples": [
+   {
+    "en": "We need to upgrade our computer system before the busy season.",
+    "zh": "在旺季到来之前，我们需要升级电脑系统。"
+   },
+   {
+    "en": "She was upgraded to business class on her flight to London.",
+    "zh": "她飞往伦敦的航班被升到了商务舱。"
+   },
+   {
+    "en": "The hotel offers a free room upgrade for regular guests.",
+    "zh": "这家酒店为常客提供免费的房间升级。"
+   }
+  ],
+  "memory_tip": "up（向上）+ grade（等级）= 提升等级，即“升级”。常见搭配：upgrade to 升级到；upgrade one's skills 提升技能；a free upgrade 免费升级。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "mortgage",
+  "seq": 286,
+  "word": "mortgage",
+  "part_of_speech": "n./v.",
+  "phonetic_uk": "/ˈmɔːɡɪdʒ/",
+  "phonetic_us": "/ˈmɔːrɡɪdʒ/",
+  "meaning_zh": "抵押贷款；按揭；抵押",
+  "meaning_en": "A loan to buy a house, secured by the property itself",
+  "examples": [
+   {
+    "en": "They took out a 30-year mortgage to buy their first home.",
+    "zh": "他们办理了 30 年的抵押贷款，买下了第一套房子。"
+   },
+   {
+    "en": "Our monthly mortgage payment is due on the first of each month.",
+    "zh": "我们每月的房贷还款在每月 1 号到期。"
+   },
+   {
+    "en": "He mortgaged his house to start his own business.",
+    "zh": "他抵押了房子来创业。"
+   }
+  ],
+  "memory_tip": "mort- 意为“死亡”（如 mortal 致命的），-gage 意为“抵押、保证”；联想：房贷要还很久，像一份“死约”一样长久。常见搭配：take out a mortgage 申请房贷；pay off a mortgage 还清房贷；monthly mortgage payment 每月房贷还款。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ },
+ {
+  "id": "picturesque",
+  "seq": 287,
+  "word": "picturesque",
+  "part_of_speech": "adj.",
+  "phonetic_uk": "/ˌpɪktʃəˈresk/",
+  "phonetic_us": "/ˌpɪktʃəˈresk/",
+  "meaning_zh": "风景如画的；美丽的；生动的",
+  "meaning_en": "Beautiful and charming, like a picture; vivid and interesting",
+  "examples": [
+   {
+    "en": "We spent the weekend in a picturesque village by the lake.",
+    "zh": "我们在湖边一个风景如画的小村庄度过了周末。"
+   },
+   {
+    "en": "The old town is famous for its picturesque streets and colorful houses.",
+    "zh": "这座老城以风景如画的街道和色彩缤纷的房屋而闻名。"
+   },
+   {
+    "en": "She gave a picturesque description of life in the countryside.",
+    "zh": "她生动地描述了乡村生活。"
+   }
+  ],
+  "memory_tip": "picture（图画）+ -esque（后缀，表示“像……的”，如 grotesque 怪诞的）= 像图画一样美的，即“风景如画的”。常见搭配：a picturesque village/scenery 风景如画的村庄/风景；picturesque description 生动的描述。",
+  "synonyms": [],
+  "antonyms": [],
+  "push_date": null
+ }
+]
