@@ -13,19 +13,39 @@ import 'presentation/theme.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  // Release 下构建错误也不再静默：显示成文字，方便定位。
-  ErrorWidget.builder = (details) => Material(
-        color: const Color(0xFFF7F6F2),
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Center(
-            child: Text(
-              '界面渲染失败：\n${details.exception}',
-              textAlign: TextAlign.center,
-            ),
+  // Release 下构建错误也不再静默：显示异常 + 堆栈前 15 行，方便定位到具体文件和行号。
+  ErrorWidget.builder = (details) {
+    final stackLines = details.stack
+        ?.toString()
+        .split('\n')
+        .where((l) => l.contains('package:newsworld/'))
+        .take(15)
+        .join('\n');
+    return Material(
+      color: const Color(0xFFF7F6F2),
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Text('界面渲染失败：',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 20)),
+              const SizedBox(height: 8),
+              Text('${details.exception}', textAlign: TextAlign.center),
+              if (stackLines != null && stackLines.isNotEmpty) ...[
+                const SizedBox(height: 16),
+                Text(stackLines,
+                    style: const TextStyle(fontSize: 12, height: 1.5)),
+              ],
+            ],
           ),
         ),
-      );
+      ),
+    );
+  };
   final db = AppDatabase();
   final appState = AppState(db);
   final settings = AppSettings();
@@ -129,7 +149,8 @@ class _MainShellState extends State<MainShell> {
         body: Center(child: CircularProgressIndicator()),
       );
     }
-    if (state.startupError != null) {
+    final startupError = state.startupError;
+    if (startupError != null) {
       return Scaffold(
         appBar: AppBar(title: Text(settings.tr('app.name'))),
         body: Padding(
@@ -144,7 +165,7 @@ class _MainShellState extends State<MainShell> {
                   textAlign: TextAlign.center,
                   style: Theme.of(context).textTheme.titleLarge),
               const SizedBox(height: 12),
-              Text(state.startupError!,
+              Text(startupError,
                   style: Theme.of(context).textTheme.bodyMedium),
               const SizedBox(height: 24),
               FilledButton(
