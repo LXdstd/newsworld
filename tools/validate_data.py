@@ -8,7 +8,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 errors = []
 
-words = json.loads((ROOT / "assets/data/words.json").read_text(encoding="utf-8"))
+# 词库拆成 3 个 part 文件：单个 words.json 301KB，超 GitHub 单文件接口 128KB 上限
+words = []
+for part in ("words-1", "words-2", "words-3"):
+    words += json.loads((ROOT / f"assets/data/{part}.json").read_text(encoding="utf-8"))
 if len(words) != 287:
     errors.append(f"words count {len(words)} != 287")
 seen = set()
